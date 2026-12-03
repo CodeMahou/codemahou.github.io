@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>انضم للغرفة — كروت الذاكرة الملكية (Royal Memory Cards)</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Cairo', system-ui, sans-serif;
+      background: radial-gradient(circle at 50% 15%, #11473b 0%, #07221d 100%);
+      color: #fff9ec;
+      min-height: 100vh;
+      display: flex; align-items: center; justify-content: center; padding: 20px;
+    }
+    .card {
+      width: 100%; max-width: 480px; text-align: center;
+      background: rgba(8, 30, 32, 0.92);
+      border: 2px solid #f5c851; border-radius: 26px;
+      padding: 36px 26px; box-shadow: 0 20px 55px rgba(0,0,0,0.55);
+    }
+    .app-icon {
+      width: 88px; height: 88px; border-radius: 22px;
+      border: 3px solid #f5c851; margin-bottom: 14px;
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.45);
+    }
+    h1 { color: #ffe787; font-size: 1.6rem; margin-bottom: 8px; }
+    p { color: #b7d7cc; font-size: 1rem; margin-bottom: 20px; }
+    .code-box {
+      background: rgba(245, 200, 81, 0.12);
+      border: 2px dashed #f5c851; border-radius: 16px;
+      padding: 14px; font-size: 2rem; font-weight: 900; letter-spacing: 5px;
+      color: #ffe787; margin-bottom: 24px; direction: ltr;
+    }
+    .btn {
+      display: block; width: 100%; padding: 15px 20px; border-radius: 16px;
+      font-weight: 900; font-size: 1.05rem; text-decoration: none; margin-bottom: 12px;
+    }
+    .btn-gold { background: linear-gradient(180deg, #ffe787 0%, #eab308 100%); color: #241404; }
+    .btn-emerald { background: linear-gradient(180deg, #34d399 0%, #059669 100%); color: #042018; }
+    .btn-subtle {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(245, 200, 81, 0.35);
+      color: #fde68a; font-size: 0.94rem;
+    }
+    .hint { font-size: 0.88rem; color: #9bc0b4; margin-top: 10px; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <img class="app-icon" src="../assets/memory-cards-icon.png" alt="Royal Memory Cards" onerror="this.style.display='none'" />
+    <h1>♠️ دعوة للعب — Royal Memory Cards</h1>
+    <p id="modeDesc">جارٍ فتح الغرفة داخل لعبة كروت الذاكرة الملكية...</p>
+    <div class="code-box" id="roomCode">------</div>
+    <a class="btn btn-gold" id="openAppBtn" href="memorycards://join">فتح في اللعبة الآن • Open in App</a>
+    <a class="btn btn-emerald" href="https://play.google.com/store/apps/details?id=com.codemahou.memorycards">تحميل من Google Play • Download</a>
+    <a class="btn btn-subtle" href="../memory_cards.html">صفحة اللعبة الرسمية • Official Game Page</a>
+    <div class="hint">إذا لم تفتح اللعبة تلقائيًا، اضغط "فتح في اللعبة الآن" أو انسخ الرمز أعلاه داخل شاشة الأونلاين.</div>
+  </div>
+  <script>
+    (function () {
+      const qs = window.location.search || "";
+      const params = new URLSearchParams(qs);
+      const mode = (params.get("mode") || "online").toLowerCase();
+      const code = (params.get("code") || "").toUpperCase();
+      const ip = params.get("ip") || "";
+      const displayVal = mode === "lan" ? (ip || "LAN") : (code || "------");
+      document.getElementById("roomCode").textContent = displayVal;
+      document.getElementById("modeDesc").textContent =
+        mode === "lan"
+          ? "دعوة لغرفة لعب محلي (Wi-Fi / Hotspot) • Local Wi-Fi Room Invite"
+          : "دعوة لغرفة لعب أونلاين • Online Multiplayer Room Invite";
+
+      const deepLink = "memorycards://join" + qs;
+      const openBtn = document.getElementById("openAppBtn");
+      openBtn.setAttribute("href", deepLink);
+
+      if (qs.length > 1) {
+        setTimeout(function () {
+          window.location.href = deepLink;
+        }, 250);
+      }
+    })();
+  </script>
+</body>
+</html>

@@ -3,7 +3,7 @@
   "studio_ar": "كود ماهو (Code Mahou)",
   "website": "https://codemahou.github.io/",
   "developer_play_url": "https://play.google.com/store/apps/developer?id=Code+Mahou",
-  "updated_at": "2026-11-28",
+  "updated_at": "2026-12-03",
   "version": 3,
   "ads": [
     {
@@ -124,6 +124,23 @@
       "accent": "#10B981",
       "badge": "22+ Games • AI Domino Camera & 3D Dice",
       "badge_ar": "+22 لعبة • كاميرا دومينو AI ونرد 3D"
+    },
+    {
+      "id": 8,
+      "package_id": "com.codemahou.memorycards",
+      "name": "Royal Memory Cards: PvP Match",
+      "name_ar": "كروت الذاكرة الملكية - كوتشينة",
+      "category": "Card & Memory Game",
+      "category_ar": "ألعاب الورق والذكاء",
+      "desc": "Online & offline playing card memory game with 28 original anime heroes, 6 royal table themes, Online PvP with QR invites, Local Wi-Fi / Hotspot multiplayer, Pass & Play, Smart AI bots, Daily Challenge, and 16 Google Play Games achievements.",
+      "desc_ar": "لعبة ذكاء وكوتشينة ملكية أونلاين وبدون نت! 28 بطل أنمي أصلي، 6 طاولات ملكية، لعب أونلاين بكود QR وشبكة محلية Wi-Fi، مؤقت دور اختياري، مهام يومية و16 إنجازاً في Google Play Games.",
+      "url": "https://play.google.com/store/apps/details?id=com.codemahou.memorycards",
+      "page_url": "https://codemahou.github.io/memory_cards.html",
+      "privacy_url": "https://codemahou.github.io/memory_cards_privacy_policy.html",
+      "icon": "https://codemahou.github.io/assets/memory-cards-icon.png",
+      "accent": "#F5C851",
+      "badge": "28 Anime Heroes • Online PvP & Wi-Fi",
+      "badge_ar": "28 بطل أنمي • أونلاين وWi-Fi محلي"
     }
   ],
   "apps": [
@@ -245,6 +262,23 @@
       "accent": "#10B981",
       "badge": "22+ Games • AI Domino Camera & 3D Dice",
       "badge_ar": "+22 لعبة • كاميرا دومينو AI ونرد 3D"
+    },
+    {
+      "id": 8,
+      "package_id": "com.codemahou.memorycards",
+      "name": "Royal Memory Cards: PvP Match",
+      "name_ar": "كروت الذاكرة الملكية - كوتشينة",
+      "category": "Card & Memory Game",
+      "category_ar": "ألعاب الورق والذكاء",
+      "desc": "Online & offline playing card memory game with 28 original anime heroes, 6 royal table themes, Online PvP with QR invites, Local Wi-Fi / Hotspot multiplayer, Pass & Play, Smart AI bots, Daily Challenge, and 16 Google Play Games achievements.",
+      "desc_ar": "لعبة ذكاء وكوتشينة ملكية أونلاين وبدون نت! 28 بطل أنمي أصلي، 6 طاولات ملكية، لعب أونلاين بكود QR وشبكة محلية Wi-Fi، مؤقت دور اختياري، مهام يومية و16 إنجازاً في Google Play Games.",
+      "url": "https://play.google.com/store/apps/details?id=com.codemahou.memorycards",
+      "page_url": "https://codemahou.github.io/memory_cards.html",
+      "privacy_url": "https://codemahou.github.io/memory_cards_privacy_policy.html",
+      "icon": "https://codemahou.github.io/assets/memory-cards-icon.png",
+      "accent": "#F5C851",
+      "badge": "28 Anime Heroes • Online PvP & Wi-Fi",
+      "badge_ar": "28 بطل أنمي • أونلاين وWi-Fi محلي"
     }
   ]
 }

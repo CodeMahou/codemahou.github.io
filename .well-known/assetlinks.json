@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.codemahou.memorycards",
+      "sha256_cert_fingerprints": [
+        "C2:2A:5B:3E:CE:C6:FF:1E:71:18:A4:0E:3E:08:A0:38:79:DF:7E:01:57:4B:4D:95:A2:5A:E7:E4:86:97:25:64"
+      ]
+    }
+  }
+]

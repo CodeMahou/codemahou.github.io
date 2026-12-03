@@ -1380,7 +1380,7 @@
 
           <div class="hero-metrics">
             <div class="metric-item">
-              <strong>7+</strong>
+              <strong>8+</strong>
               <span data-i18n="metricApps">Published Android Apps</span>
             </div>
             <div class="metric-item">
@@ -1440,7 +1440,7 @@
         </div>
 
         <div class="filter-bar" role="tablist" aria-label="Filter applications by category">
-          <button type="button" class="filter-btn active" data-filter="all" data-i18n="filterAll">All Apps (7)</button>
+          <button type="button" class="filter-btn active" data-filter="all" data-i18n="filterAll">All Apps (8)</button>
           <button type="button" class="filter-btn" data-filter="health" data-i18n="filterHealth">Health &amp; Care</button>
           <button type="button" class="filter-btn" data-filter="transit" data-i18n="filterTransit">Navigation &amp; Transit</button>
           <button type="button" class="filter-btn" data-filter="culture" data-i18n="filterCulture">Games &amp; Anime</button>
@@ -1615,6 +1615,22 @@
           </div>
           <span class="legal-badge">App Page &rarr;</span>
         </a>
+
+        <a href="./memory_cards_privacy_policy.html" class="legal-card">
+          <div class="legal-info">
+            <h3>Royal Memory Cards: PvP Match — Privacy Policy</h3>
+            <p>com.codemahou.memorycards • AR / EN</p>
+          </div>
+          <span class="legal-badge" data-i18n="viewDoc">View Policy &rarr;</span>
+        </a>
+
+        <a href="./memory_cards.html" class="legal-card">
+          <div class="legal-info">
+            <h3>كروت الذاكرة الملكية (Royal Memory Cards) — Official Game Page</h3>
+            <p>memory_cards.html • AR / EN</p>
+          </div>
+          <span class="legal-badge">Game Page &rarr;</span>
+        </a>
       </div>
     </section>
   </main>
@@ -1632,9 +1648,11 @@
         <a href="./cairo-metro-guide.html">Cairo Metro Guide</a>
         <a href="./japandizer.html">Japandizer</a>
         <a href="./score_memory.html">Score Memory</a>
+        <a href="./memory_cards.html">Royal Memory Cards</a>
         <a href="./wimeco.html">WiMeCo Windows App</a>
         <a href="./autobis_complete.html">Autobis Complete</a>
         <a href="./mal_random_anime.html">MAL Random Anime</a>
+        <a href="./memory_cards_privacy_policy.html">Memory Cards Policy</a>
         <a href="./score_memory_privacy_policy.html">Score Memory Policy</a>
         <a href="./autobis_complete_privacy_policy.html">Autobis Policy</a>
         <a href="./mal_random_anime_privacy_policy.html">MAL Anime Policy</a>
@@ -1814,6 +1832,29 @@
           ar: ["+22 لعبة ومشاركة QR", "كاميرا دومينو بالذكاء الاصطناعي", "نرد 3D وعملة ومؤقت", "14 لغة ونسخ سحابي"]
         },
         svgIcon: `<img src="./assets/score-memory-icon.png" alt="Score Memory" style="width:100%;height:100%;border-radius:14px;object-fit:cover;" />`
+      },
+      {
+        id: "memorycards",
+        name: "Royal Memory Cards: PvP Match",
+        nameAr: "كروت الذاكرة الملكية: لعبة الكوتشينة",
+        packageId: "com.codemahou.memorycards",
+        categoryKey: "culture",
+        categoryLabel: { en: "Card & Memory Game", ar: "ألعاب الورق والذكاء" },
+        accent: "#f5c851",
+        iconBg: "rgba(245, 200, 81, 0.14)",
+        glow: "rgba(245, 200, 81, 0.24)",
+        playStoreUrl: "https://play.google.com/store/apps/details?id=com.codemahou.memorycards",
+        privacyPolicyUrl: "./memory_cards_privacy_policy.html",
+        webPageUrl: "./memory_cards.html",
+        description: {
+          en: "Online & offline anime-inspired playing card memory game! Battle friends live via QR room codes, play offline over Local Wi-Fi / Hotspot or Pass & Play, challenge smart AI bots, and collect 28 original anime heroes, 6 royal tables, and 16 Play Games achievements.",
+          ar: "لعبة ذكاء وكوتشينة ملكية أونلاين وبدون نت! تحدَّ أصدقاءك عبر غرف أونلاين بمسح QR أو على نفس شبكة Wi-Fi والهوتسبوت أو ضد الذكاء الاصطناعي، واجمع 28 بطل أنمي أصلي و6 طاولات ملكية و16 إنجازاً عبر Google Play Games."
+        },
+        features: {
+          en: ["Online PvP & Local Wi-Fi", "28 Original Anime Heroes", "12–52 Card Classic Deck", "16 Play Games Achievements"],
+          ar: ["أونلاين وWi-Fi بدون نت", "28 بطل أنمي و6 طاولات", "كوتشينة 12 إلى 52 ورقة", "16 إنجاز Google Play Games"]
+        },
+        svgIcon: `<img src="./assets/memory-cards-icon.png" alt="Royal Memory Cards" style="width:100%;height:100%;border-radius:14px;object-fit:cover;" />`
       }
     ];
 
@@ -1834,7 +1875,7 @@
         appsSectionTag: "OFFICIAL PORTFOLIO",
         appsSectionTitle: "Our Featured Applications",
         appsSectionDesc: "Discover our suite of Android applications engineered for reliability, speed, and an effortless user experience.",
-        filterAll: "All Apps (7)",
+        filterAll: "All Apps (8)",
         filterHealth: "Health & Care",
         filterTransit: "Navigation & Transit",
         filterCulture: "Japanese & Anime",
@@ -1875,7 +1916,7 @@
         appsSectionTag: "OFFICIAL PORTFOLIO • معرض الأعمال",
         appsSectionTitle: "تطبيقات Code Mahou المميزة",
         appsSectionDesc: "تعرّف على باقة تطبيقاتنا المصممة بعناية لتقديم تجربة استخدام سلسة، سريعة، وموثوقة.",
-        filterAll: "الكل (7)",
+        filterAll: "الكل (8)",
         filterHealth: "الصحة والعناية",
         filterTransit: "المواصلات والملاحة",
         filterCulture: "اليابانية والأنمي",
