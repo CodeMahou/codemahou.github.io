@@ -1,0 +1,70 @@
+(function () {
+  "use strict";
+
+  const DICT = {
+  en: {
+    navPrivacy: "🛡️ Privacy Policy",
+    navHome: "🏠 All Studio Apps",
+    heroBadge: "15,000+ ANIME DATABASE • OFFLINE & LIVE MAL SYNC",
+    heroTitle: 'MAL Random Anime — <span class="gradient-text">Discover Your Next Favorite Anime</span> in One Tap!',
+    heroLead: "Don't know what to watch next? End decision fatigue with an instant random anime roulette across 15,000+ titles, or fine-tune your discovery by genre, type, rating, and release year. Explore seasonal anime charts, translate synopses, and unlock collectible anime memes!",
+    ctaPlayStore: "Download on Google Play",
+    ctaPrivacy: "Official Privacy Policy",
+    specDbLabel: "Embedded Database",
+    specDbVal: "15,000+ Anime Titles",
+    specModesLabel: "Discovery Modes",
+    specModesVal: "1-Tap, Advanced & Seasonal",
+    specExtraLabel: "Fun Extras",
+    specExtraVal: "Anime Quotes & Memes Gallery",
+    specThemeLabel: "Customization",
+    specThemeVal: "Dark Mode & Custom Wallpapers",
+    featSectionTitle: "Everything You Need to Find Your Next Anime",
+    featSectionSub: "Engineered for anime fans who want both instant offline discovery and rich MyAnimeList integration.",
+    f1Title: "🎲 1-Tap Random Anime Roulette",
+    f1Desc: "Tap 'Let's Find An Awesome Random Anime' to pull a surprise recommendation from 15,000+ classic and modern anime titles with a theater-curtain reveal animation.",
+    f2Title: "🎯 Advanced Multi-Filter Search",
+    f2Desc: "Customize your random roll by selecting specific Anime Types (TV, Movie, OVA, Special, ONA), Age Ratings, multiple Genres at once, and exact Airing Year ranges (From / To).",
+    f3Title: "📅 Seasonal Anime Charts",
+    f3Desc: "Browse current or past anime seasons by selecting any year and season (Winter, Spring, Summer, Fall) to see every airing title and jump straight into its details.",
+    f4Title: "🌐 Synopsis Translation & Trailers",
+    f4Desc: "View English, Japanese, and alternative titles, episodes, studios, opening/ending themes, official trailers, 1-tap Google Translate for the story synopsis, and direct MyAnimeList links.",
+    f5Title: "🖼️ Exact-Screen Wallpaper Finder",
+    f5Desc: "View high-res anime image galleries with pinch-to-zoom, download or share posters, or launch a 1-tap Google Images search pre-filtered to your phone's exact screen resolution!",
+    f6Title: "😂 Anime Quotes, Memes & History",
+    f6Desc: "Read iconic anime quotes or memes while loading, unlock and expand your personal Memes Collection gallery, review your full discovery History, and set custom wallpapers & Dark Theme."
+  },
+  ar: {
+    navPrivacy: "🛡️ سياسة الخصوصية",
+    navHome: "🏠 كل تطبيقات الاستوديو",
+    heroBadge: "قاعدة بيانات +15,000 أنمي • يعمل محلياً ومع MyAnimeList",
+    heroTitle: 'MAL Random Anime — <span class="gradient-text">اكتشف أنميك المفضل القادم</span> بضغطة زر واحدة!',
+    heroLead: "محتار تتفرج على إيه النهاردة؟ ودّع الحيرة مع مولّد الأنمي العشوائي الذكي لأكثر من 15,000 أنمي، أو حدد شروطك الخاصة بالتصنيف، النوع، الفئة العمرية، وسنة العرض. تصفح أنميات المواسم، ترجم القصة فوراً، واجمع ألبوم ميمز الأنمي!",
+    ctaPlayStore: "حمّل التطبيق من Google Play",
+    ctaPrivacy: "سياسة الخصوصية الرسمية",
+    specDbLabel: "قاعدة البيانات المدمجة",
+    specDbVal: "أكثر من 15,000 أنمي",
+    specModesLabel: "أوضاع الاكتشاف",
+    specModesVal: "عشوائي، فلترة متقدمة، ومواسم",
+    specExtraLabel: "إضافات ترفيهية",
+    specExtraVal: "مقولات أنمي وألبوم ميمز",
+    specThemeLabel: "التخصيص والمظهر",
+    specThemeVal: "وضع ليلي وخلفيات مخصصة",
+    featSectionTitle: "كل ما يحتاجه أوتاكو لاكتشاف الأنمي القادم",
+    featSectionSub: "مصمم ليجمع بين سرعة قاعدة البيانات المحلية وتفاصيل موقع MyAnimeList الكاملة.",
+    f1Title: "🎲 اقتراح أنمي عشوائي بضغطة واحدة",
+    f1Desc: "اضغط على زر الاقتراح العشوائي لتحصل فوراً على أنمي جديد من بين أكثر من 15,000 عمل كلاسيكي وحديث مع مؤثرات فتح الستار المسرحي.",
+    f2Title: "🎯 فلترة متقدمة حسب ذوقك",
+    f2Desc: "خصص الاقتراح العشوائي باختيار نوع العرض (TV, Movie, OVA, Special, ONA)، التصنيف العمري، عدة تصنيفات (Genres) معاً، وفترة سنوات العرض (من سنة إلى سنة).",
+    f3Title: "📅 دليل أنميات المواسم (Seasonal Anime)",
+    f3Desc: "استعرض أنميات الموسم الحالي أو أي موسم سابق باختيار السنة والفصل (شتاء، ربيع، صيف، خريف) مع عرض البوسترات والتفاصيل الكاملة.",
+    f4Title: "🌐 ترجمة القصة، التريلر، وأغاني البداية والنهاية",
+    f4Desc: "تعرف على الأسماء الإنجليزية واليابانية، عدد الحلقات، الاستوديو، أغاني الـ OP/ED، مشاهدة التريلر، وترجمة قصة الأنمي بضغطة زر عبر ترجمة جوجل.",
+    f5Title: "🖼️ البحث عن خلفيات بمقاس شاشتك بالضبط",
+    f5Desc: "تصفح معرض صور الأنمي بجودة عالية مع إمكانية التحميل والمشاركة، أو ابحث في صور جوجل بضغطة واحدة عن خلفيات للأنمي مطابقة لأبعاد شاشة هاتفك!",
+    f6Title: "😂 مقولات، ألبوم ميمز، وسجل كامل",
+    f6Desc: "استمتع بمقولات وميمز الأنمي أثناء التحميل، وافتح خانات جديدة في معرض الميمز الخاص بك (Memes Collection)، مع حفظ سجل الأنميات السابقة ودعم الوضع الليلي."
+  }
+};
+
+  window.initCodeMahouAppPage({ dict: DICT, defaultLang: "en" });
+})();

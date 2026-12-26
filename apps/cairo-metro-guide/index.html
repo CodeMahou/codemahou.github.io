@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cairo Metro Guide: Map &amp; Fare — Code Mahou</title>
+  <meta name="description" content="Offline Cairo Metro interactive map covering all 3 lines & 84 stations, route planner, official 2026 ticket fares, GPS nearest station finder, and 9 languages." />
+  <meta property="og:title" content="Cairo Metro Guide: Map &amp; Fare — Code Mahou" />
+  <meta property="og:description" content="Navigate Greater Cairo's entire metro network offline with smart transfer routing, official ticket & subscription calculator, and 9 global languages." />
+  <meta property="og:image" content="../../assets/apps/cairometro/feature.webp" />
+  <link rel="icon" type="image/png" href="../../assets/cairometro-icon.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="../../css/app-showcase.css" />
+</head>
+<body data-app="cairo-metro-guide">
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="../../index.html" class="brand-link" dir="ltr">
+        <img src="../../assets/logo-main.png" alt="Code Mahou" />
+        <div class="brand-title">Code<span>Mahou</span></div>
+      </a>
+      <div class="nav-controls">
+        <a href="../../index.html#apps" class="control-btn" data-i18n="backPortfolio">&larr; All Apps</a>
+        <button type="button" class="control-btn" id="langBtn">🌐 <span id="langLabel">عربي</span></button>
+        <button type="button" class="control-btn" id="themeBtn"><span id="themeIcon">☀️</span></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="app-hero">
+      <div>
+        <div class="app-identity">
+          <img src="../../assets/cairometro-icon.png" alt="Cairo Metro Guide Official Icon" class="app-real-icon" />
+          <div>
+            <span class="app-badge" data-i18n="badge">Transit &amp; Navigation</span>
+            <h1 data-i18n="title">Cairo Metro Guide: Map &amp; Fare</h1>
+            <span class="pkg-pill" dir="ltr">com.codemahou.cairometroguide</span>
+          </div>
+        </div>
+
+        <p class="hero-desc" data-i18n="lead">
+          Your ultimate offline companion for navigating Greater Cairo's entire metro network. Features an interactive schematic map across all 3 lines (84 stations), smart multi-route transfer planning, official EGP ticket &amp; subscription calculators, GPS nearest-station finder, and full support for 9 global languages.
+        </p>
+
+        <div class="hero-btns">
+          <a href="https://play.google.com/store/apps/details?id=com.codemahou.cairometroguide" target="_blank" rel="noopener" class="btn-play">
+            <span data-i18n="btnPlay">Get it on Google Play</span>
+          </a>
+          <a href="../../privacy/cairo-metro-guide.html" class="btn-outline">
+            <span>🛡️</span>
+            <span data-i18n="btnPolicy">Privacy Policy</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="feature-banner-box">
+        <img src="../../assets/apps/cairometro/feature.webp" alt="Cairo Metro Guide Feature Graphic" />
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title" data-i18n="featHeader">Key Features &amp; Capabilities</h2>
+      <p class="section-sub" data-i18n="featSub">Built for daily commuters, students, and tourists exploring Cairo.</p>
+
+      <div class="features-grid">
+        <div class="feat-card">
+          <h3 data-i18n="f1Title">🗺️ Interactive 84-Station Offline Map</h3>
+          <p data-i18n="f1Desc">High-precision schematic map covering Line 1, Line 2, and Line 3 (including Rod El-Farag Axis &amp; Cairo University branches) with Pinch-to-Zoom and station facilities.</p>
+        </div>
+        <div class="feat-card">
+          <h3 data-i18n="f2Title">🧭 Smart Route &amp; Transfer Planner</h3>
+          <p data-i18n="f2Desc">Compares Shortest Route vs. Less-Crowded Transfer alternatives with station counts, travel time estimates, and Live Trip Tracker alerts.</p>
+        </div>
+        <div class="feat-card">
+          <h3 data-i18n="f3Title">🎫 Official 2026 Ticket Fare Calculator</h3>
+          <p data-i18n="f3Desc">Automatically calculates ticket color (Yellow, Green, Pink, Purple) and EGP prices for Public, Seniors (60+/70+), Military/Police, and Special Needs.</p>
+        </div>
+        <div class="feat-card">
+          <h3 data-i18n="f4Title">📍 On-Device GPS Nearest Station</h3>
+          <p data-i18n="f4Desc">Instantly locates the 3 closest Cairo Metro stations to your current GPS position with exact distance in kilometers—processed 100% locally on your device.</p>
+        </div>
+        <div class="feat-card">
+          <h3 data-i18n="f5Title">💳 Subscription Savings &amp; Smart Wallet</h3>
+          <p data-i18n="f5Desc">Calculate monthly/quarterly pass savings, locate subscription offices, and simulate Contactless Smart Card Wallet balance deductions.</p>
+        </div>
+        <div class="feat-card">
+          <h3 data-i18n="f6Title">🌍 Landmarks Guide &amp; 9 Languages</h3>
+          <p data-i18n="f6Desc">Explore Cairo's top tourist attractions with nearest metro stations, fully translated into Arabic, English, Russian, Chinese, Japanese, German, French, Spanish, and Italian.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title" data-i18n="shotsHeader">App Screenshots</h2>
+      <p class="section-sub" data-i18n="shotsSub">Fast, modern, and works 100% offline anywhere underground.</p>
+      <div class="shots-rail">
+        <div class="shot-card"><img src="../../assets/apps/cairometro/shot_1.webp" alt="Cairo Metro Screenshot 1" loading="lazy" /></div>
+        <div class="shot-card"><img src="../../assets/apps/cairometro/shot_2.webp" alt="Cairo Metro Screenshot 2" loading="lazy" /></div>
+        <div class="shot-card"><img src="../../assets/apps/cairometro/shot_3.webp" alt="Cairo Metro Screenshot 3" loading="lazy" /></div>
+        <div class="shot-card"><img src="../../assets/apps/cairometro/shot_4.webp" alt="Cairo Metro Screenshot 4" loading="lazy" /></div>
+        <div class="shot-card"><img src="../../assets/apps/cairometro/shot_5.webp" alt="Cairo Metro Screenshot 5" loading="lazy" /></div>
+        <div class="shot-card"><img src="../../assets/apps/cairometro/shot_6.webp" alt="Cairo Metro Screenshot 6" loading="lazy" /></div>
+        <div class="shot-card"><img src="../../assets/apps/cairometro/shot_7.webp" alt="Cairo Metro Screenshot 7" loading="lazy" /></div>
+        <div class="shot-card"><img src="../../assets/apps/cairometro/shot_8.webp" alt="Cairo Metro Screenshot 8" loading="lazy" /></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 <strong>Code Mahou</strong> — Cairo Metro Guide (<code>com.codemahou.cairometroguide</code>). All rights reserved.
+  </footer>
+
+  <script src="../../js/app-page.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

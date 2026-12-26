@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>أوتوبيس كومبليت - كشكول الذكريات | Autobis Complete: Scattergories Notebook | Code Mahou</title>
+  <meta name="description" content="اللعبة الأصلية بالورقة والقلم (ولد، بنت، حيوان، نبات، جماد، بلد + 36 فكرة) دلوقتي مع شلتك على نفس شبكة الـ Wi-Fi والهوتسبوت بدون إنترنت أو أونلاين بكود الغرفة والـ QR!" />
+  <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="../../css/app-landing.css" />
+</head>
+<body data-app="autobis-complete">
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="../../index.html" class="brand-link">
+        <img src="../../assets/autobis-icon.png" alt="Autobis Complete" onerror="this.src='../../assets/logo-main.png'" />
+        <span>Code Mahou • أوتوبيس كومبليت</span>
+      </a>
+      <div class="nav-actions">
+        <button type="button" class="btn-outline" id="langBtn">🌐 <span id="langLabel">English</span></button>
+        <button type="button" class="btn-outline" id="themeBtn" aria-label="Toggle Dark/Light Theme"><span id="themeIcon">☀️</span></button>
+        <a href="../../privacy/autobis-complete.html" class="btn-outline" data-i18n="navPrivacy">🛡️ سياسة الخصوصية</a>
+        <a href="../../index.html" class="btn-outline" data-i18n="navHome">🏠 كل تطبيقات الاستوديو</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Smart Room Deep-Link Auto-Redirect Banner (Shown when opened via WhatsApp invite link ?target=BUS-XXX) -->
+    <div id="roomJoinBanner" class="room-join-banner">
+      <div class="room-join-card">
+        <div class="room-join-icon">🚌🔔</div>
+        <h2 id="roomJoinTitle" class="room-join-title">
+          جاري فتح الغرفة في تطبيق "أوتوبيس كومبليت"...
+        </h2>
+        <p id="roomJoinSub" class="room-join-sub"></p>
+        <div class="room-join-actions">
+          <a id="openInAppBtn" href="#" class="btn-playstore room-join-cta">
+            🚀 اضغط هنا لفتح الغرفة داخل اللعبة فوراً!
+          </a>
+          <a href="https://play.google.com/store/apps/details?id=com.codemahou.autobis_complete" class="btn-outline room-join-store">
+            📲 حمّل اللعبة من Google Play
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <section class="hero">
+      <div>
+        <div class="badge-pill">
+          <span>🚌</span>
+          <span data-i18n="heroBadge">لعبة الشلة واللمة رقم #1 بالعربي والإنجليزي</span>
+        </div>
+        <h1 data-i18n-html="heroTitle">
+          أوتوبيس كومبليت — <span class="gradient-text">كشكول الذكريات</span> مع شلتك في أي مكان!
+        </h1>
+        <p class="hero-lead" data-i18n="heroLead">
+          استرجع ذكريات الكشكول المسطر والقلم الجاف الأزرق وختم الدرجة النهائية 10/10! العب (ولد، بنت، حيوان، نبات، جماد، بلد + 36 فئة مبتكرة) مع أصحابك على نفس شبكة الـ Wi-Fi أو الـ Hotspot بدون إنترنت، أو أونلاين بكود الغرفة ومسح الـ QR السريع، أو ضد لاعبين افتراضيين أذكياء (Bots).
+        </p>
+
+        <div class="cta-row">
+          <a href="https://play.google.com/store/apps/details?id=com.codemahou.autobis_complete" target="_blank" rel="noopener" class="btn-playstore">
+            <span>▶</span>
+            <span data-i18n="btnPlayStore">حمّل اللعبة مجاناً من Google Play</span>
+          </a>
+          <a href="../../privacy/autobis-complete.html" class="btn-outline btn-outline-lg">
+            <span>🛡️</span>
+            <span data-i18n="btnPolicy">سياسة الخصوصية الرسمية</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="showcase-card">
+        <img src="../../assets/autobis-icon.png" alt="أوتوبيس كومبليت - كشكول الذكريات" onerror="this.src='../../assets/logo-main.png'" />
+        <h3 data-i18n="cardTitle">🚌 أوتوبيس كومبليت (الإصدار الكامل)</h3>
+        <ul class="spec-list">
+          <li><span data-i18n="specModes">أطوار اللعب</span><strong data-i18n="specModesVal">Wi-Fi / Hotspot محلي • أونلاين • Bots</strong></li>
+          <li><span data-i18n="specLangs">اللغات المدعومة</span><strong data-i18n="specLangsVal">العربية (أ-ي) والإنجليزية (A-Z)</strong></li>
+          <li><span data-i18n="specTemplates">القوالب والأفكار</span><strong data-i18n="specTemplatesVal">4 قوالب جاهزة + 36 فكرة + تصميم حر</strong></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title" data-i18n="featTitle">✨ أهم مميزات لعبة أوتوبيس كومبليت</h2>
+      <p class="section-sub" data-i18n="featSub">تجربة كشكول تفاعلية مصممة لأقصى حماس وسرعة على جميع الهواتف.</p>
+
+      <div class="grid-3">
+        <div class="card">
+          <h3 data-i18n="f1Title">📡 ٣ طرق لعب جماعية وفردية</h3>
+          <ul>
+            <li data-i18n="f1_1"><strong>شبكة محلية / Hotspot بدون إنترنت:</strong> اكتشاف تلقائي للغرف القريبة أو انضمام فوري بمسح كود الـ QR بالكاميرا.</li>
+            <li data-i18n="f1_2"><strong>غرف أونلاين سريعة:</strong> أنشئ غرفة بكود قصير وشارك رابط الدعوة المباشر على واتساب ليفتح اللعبة على الغرفة فوراً.</li>
+            <li data-i18n="f1_3"><strong>تحدي الكمبيوتر (Smart Bots):</strong> العب في أي وقت ضد شخصيات ذكية (سارة الدحيحة، كريم السريع، عمر الفنان).</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3 data-i18n="f2Title">🖍️ تصحيح جماعي عادل بالقلم الأحمر</h3>
+          <ul>
+            <li data-i18n="f2_1"><strong>منع تصحيح اللاعب لنفسه:</strong> يصحح كل لاعب إجابات المنافسين فقط (10 صح فريد، 5 مكرر، 0 خطأ) والأغلبية تحسم الدرجة والهوست يكسر التعادل.</li>
+            <li data-i18n="f2_2"><strong>مدقق لغوي ذكي (عربي/إنجليزي):</strong> يقبل الكلمات مع أو بدون (ال التعريف / The) ويوحد الهمزات تلقائياً ويكتشف الإجابات المكررة.</li>
+            <li data-i18n="f2_3"><strong>وقت الجولة والتصحيح قابل للتخصيص:</strong> شريط أوتوبيس علوي ثابت يعرض العد التنازلي طوال الوقت دون أن يختفي أثناء التمرير.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3 data-i18n="f3Title">💡 وسائل مساعدة، تراكات موسيقية، وأرشيف</h3>
+          <ul>
+            <li data-i18n="f3_1"><strong>٣ وسائل مساعدة تكتيكية:</strong> برشامة التلميح 💡، الحبر السري 🖋️ (يحمي إجابتك بـ 10 درجات حتى لو تكررت!)، ووقت إضافي +15 ثانية ⏳.</li>
+            <li data-i18n="f3_2"><strong>صندوق موسيقى بـ ٥ تراكات + وضع عشوائي:</strong> ألحان حماسية متنوعة لتكسر الملل مع مؤثرات كلاكس الأوتوبيس والأختام.</li>
+            <li data-i18n="f3_3"><strong>كشكول الذكريات ودرع VIP للهوست:</strong> احفظ نتائج سهراتك في الأرشيف، وإذا كان الهوست مشتركاً في VIP تُعفى الغرفة بالكامل من الإعلانات!</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 <strong>Code Mahou</strong> — Autobis Complete.</p>
+    <p class="mt-8">
+      <a href="../../index.html">Code Mahou Studio</a> •
+      <a href="../../privacy/autobis-complete.html">Privacy Policy | سياسة الخصوصية</a> •
+      <a href="https://play.google.com/store/apps/details?id=com.codemahou.autobis_complete" target="_blank" rel="noopener">Google Play</a>
+    </p>
+  </footer>
+
+  <script src="../../js/app-page.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

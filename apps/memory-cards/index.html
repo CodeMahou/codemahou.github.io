@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>كروت الذاكرة الملكية - كوتشينة | Royal Memory Cards: PvP Match | Code Mahou</title>
+  <meta name="description" content="لعبة كروت الذاكرة الملكية بالكوتشينة — العب أونلاين بكود QR، شبكة محلية Wi-Fi بدون نت، أو ضد 28 بطل أنمي ذكي مع 6 طاولات ملكية، مؤقت دور اختياري، وتحديات يومية!" />
+  <meta property="og:title" content="Royal Memory Cards: PvP Match | كروت الذاكرة الملكية" />
+  <meta property="og:description" content="Online & Offline Memory Card Game! 28 Anime Heroes, 6 Royal Tables, Local Wi-Fi, Pass & Play, and Google Play Games Achievements." />
+  <meta property="og:image" content="../../assets/memory-cards-icon.png" />
+  <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="../../css/app-landing.css" />
+</head>
+<body data-app="memory-cards">
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="../../index.html" class="brand-link">
+        <img src="../../assets/memory-cards-icon.png" alt="Royal Memory Cards" onerror="this.src='../../assets/logo-main.png'" />
+        <span data-i18n="brandName">Code Mahou • كروت الذاكرة الملكية</span>
+      </a>
+      <div class="nav-actions">
+        <button type="button" class="btn-outline" id="langBtn">🌐 <span id="langLabel">English</span></button>
+        <button type="button" class="btn-outline" id="themeBtn" aria-label="Toggle Dark/Light Theme"><span id="themeIcon">☀️</span></button>
+        <a href="../../privacy/memory-cards.html" class="btn-outline" data-i18n="navPrivacy">🛡️ سياسة الخصوصية</a>
+        <a href="../../index.html" class="btn-outline" data-i18n="navHome">🏠 كل تطبيقات الاستوديو</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Smart Deep-Link Banner when opened with ?code= or ?ip= -->
+    <div id="roomJoinBanner" class="room-join-banner">
+      <div class="room-join-card">
+        <div class="room-join-icon">♠️👑</div>
+        <h2 id="roomJoinTitle" class="room-join-title">
+          جاري فتح الغرفة داخل لعبة كروت الذاكرة الملكية...
+        </h2>
+        <p id="roomJoinSub" class="room-join-sub"></p>
+        <div class="room-join-actions">
+          <a id="openInAppBtn" href="memorycards://join" class="btn-playstore">
+            🚀 <span data-i18n="openRoomNow">فتح الغرفة داخل اللعبة الآن</span>
+          </a>
+          <a href="https://play.google.com/store/apps/details?id=com.codemahou.memorycards" target="_blank" rel="noopener" class="btn-outline room-join-store">
+            📲 <span data-i18n="downloadAppShort">تحميل من Google Play</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <section class="hero">
+      <div>
+        <div class="badge-pill">
+          <span>♠️</span>
+          <span data-i18n="heroBadge">لعبة الذكاء والكوتشينة الملكية • أونلاين وبدون إنترنت</span>
+        </div>
+        <h1 data-i18n-html="heroTitle">
+          كروت الذاكرة الملكية — <span class="gradient-text">تحدي الكوتشينة</span> والأنمي مع أصدقائك!
+        </h1>
+        <p class="hero-lead" data-i18n="heroLead">
+          اختبر قوة ذاكرتك وسرعة بديهتك في تجربة كوتشينة ملكية فاخرة برسومات أنمي أصلية! العب أونلاين بكود الغرفة ومسح QR، أو على نفس شبكة الـ Wi-Fi والهوتسبوت بدون نت، أو على نفس الهاتف (Pass &amp; Play)، أو تحدَّ الذكاء الاصطناعي واجمع 28 بطلاً و6 طاولات ملكية.
+        </p>
+
+        <div class="cta-row">
+          <a href="https://play.google.com/store/apps/details?id=com.codemahou.memorycards" target="_blank" rel="noopener" class="btn-playstore">
+            <span>▶</span>
+            <span data-i18n="btnPlayStore">حمّل اللعبة مجاناً من Google Play</span>
+          </a>
+          <a href="../../privacy/memory-cards.html" class="btn-outline btn-outline-lg">
+            <span>🛡️</span>
+            <span data-i18n="btnPolicy">سياسة الخصوصية الرسمية</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="showcase-card">
+        <img src="../../assets/memory-cards-icon.png" alt="Royal Memory Cards: PvP Match" onerror="this.src='../../assets/logo-main.png'" />
+        <h3 data-i18n="cardTitle">👑 Royal Memory Cards: PvP Match</h3>
+        <ul class="spec-list">
+          <li><span data-i18n="specModes">أوضاع اللعب</span><strong data-i18n="specModesVal">أونلاين • Wi-Fi محلي • Pass &amp; Play • AI</strong></li>
+          <li><span data-i18n="specDecks">أحجام الطاولة</span><strong data-i18n="specDecksVal">12 • 16 • 20 • 24 • 36 • 52 كارت</strong></li>
+          <li><span data-i18n="specShop">التخصيص الملكي</span><strong data-i18n="specShopVal">28 بطل أنمي • 6 طاولات • 12 ظهر كارت</strong></li>
+          <li><span data-i18n="specLangs">اللغات والإنجازات</span><strong data-i18n="specLangsVal">العربية (RTL) والإنجليزية • 16 إنجاز Play Games</strong></li>
+        </ul>
+      </div>
+    </section>
+
+    <div class="highlights-strip">
+      <div class="stat-tile">
+        <span class="num">28</span>
+        <span class="lbl" data-i18n="statHeroes">بطل أنمي أصلي</span>
+      </div>
+      <div class="stat-tile">
+        <span class="num">6</span>
+        <span class="lbl" data-i18n="statTables">طاولات ملكية فاخرة</span>
+      </div>
+      <div class="stat-tile">
+        <span class="num">12–52</span>
+        <span class="lbl" data-i18n="statCards">ورقة كوتشينة بدون تمرير</span>
+      </div>
+      <div class="stat-tile">
+        <span class="num">16</span>
+        <span class="lbl" data-i18n="statAchieve">إنجاز Google Play Games</span>
+      </div>
+    </div>
+
+    <section class="section">
+      <h2 class="section-title" data-i18n="featTitle">✨ أهم مميزات كروت الذاكرة الملكية</h2>
+      <p class="section-sub" data-i18n="featSub">تجربة كوتشينة وذكاء سلسة مصممة للعب الفردي والعائلي والتنافسي أونلاين وبدون إنترنت.</p>
+
+      <div class="grid-3">
+        <div class="card">
+          <h3 data-i18n="f1Title">🌍 5 أوضاع لعب (أونلاين وبدون نت)</h3>
+          <ul>
+            <li data-i18n-html="f1_1"><strong>تحديات أونلاين مباشرة (Online PvP):</strong> أنشئ غرفة عامة أو خاصة محمية بكلمة مرور وادعُ أصدقاءك فوراً عبر <strong>رمز QR</strong> أو <strong>واتساب</strong> أو رابط مباشر.</li>
+            <li data-i18n-html="f1_2"><strong>لعب محلي بدون إنترنت (Wi-Fi / Hotspot):</strong> اكتشاف تلقائي للغرف القريبة على نفس الشبكة للعب الجماعي بدون استهلاك بيانات.</li>
+            <li data-i18n-html="f1_3"><strong>ذكاء اصطناعي + Pass &amp; Play + التحدي اليومي:</strong> تحدَّ 3 مستويات صعوبة للبوتات، أو حتى 4 لاعبين على جهاز واحد، أو لوحة التحدي اليومي العالمية كل 24 ساعة.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3 data-i18n="f2Title">♠️ أوراق كوتشينة أصيلة وقواعد مرنة</h3>
+          <ul>
+            <li data-i18n-html="f2_1"><strong>3 قواعد تطابق تناسب الجميع:</strong> الرقم والنوع (تطابق تام)، الرقم واللون (كوتشينة واحدة حقيقية 52 ورقة)، أو الرقم فقط للعب السريع.</li>
+            <li data-i18n-html="f2_2"><strong>6 أحجام طاولات كاملة بدون تمرير:</strong> اختر بين 12، 16، 20، 24، 36، أو 52 كارت كاملة بتصميم كلاسيكي واضح وسلس.</li>
+            <li data-i18n-html="f2_3"><strong>مؤقت دور اختياري وتلميحات ذهبية:</strong> يختار المضيف وقت الدور (بدون مؤقت، 10، 15، 20، أو 30 ثانية) مع إضاءة ذهبية واضحة عند استخدام التلميح.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3 data-i18n="f3Title">👑 متجر ملكي ضخم ومكافآت وإنجازات</h3>
+          <ul>
+            <li data-i18n-html="f3_1"><strong>28 بطل أنمي ومغامرو البحار:</strong> اجمع شخصيات نادرة وملحمية وأسطورية أصلية 100% مع 6 خلفيات طاولات (الزمرد الملكي، سفينة المحيط، الساكورا، الفراعنة، النجوم، ومخمل VIP).</li>
+            <li data-i18n-html="f3_2"><strong>تخصيص شامل:</strong> 12 تصميماً فاخراً لظهر الكوتشينة، 8 أشكال لورق اللعب، 10 إطارات ملكية للبروفايل، وتصدير بطاقة الفوز للمشاركة.</li>
+            <li data-i18n-html="f3_3"><strong>مهام ومكافآت وPlay Games:</strong> دخول يومي 7 أيام، عجلة الحظ المجانية، 5 مهام يومية + 3 أسبوعية، و16 إنجازاً ولوحتا صدارة عالميتان عبر Google Play Games.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 <strong>Code Mahou</strong> — Royal Memory Cards (<code>com.codemahou.memorycards</code>).</p>
+    <p class="mt-8">
+      <a href="../../index.html">Code Mahou Studio</a> •
+      <a href="../../privacy/memory-cards.html">Privacy Policy | سياسة الخصوصية</a> •
+      <a href="https://play.google.com/store/apps/details?id=com.codemahou.memorycards" target="_blank" rel="noopener">Google Play</a>
+    </p>
+  </footer>
+
+  <script src="../../js/app-page.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

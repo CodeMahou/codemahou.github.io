@@ -1,0 +1,221 @@
+/* ==========================================================================
+   CODE MAHOU — SHARED PRIVACY POLICY STYLES
+   Used by all 8 policy pages under /privacy/<slug>.html
+   ========================================================================== */
+:root {
+  --primary: #0d9488;
+  --primary-dark: #065f46;
+  --accent: #f59e0b;
+  --bg: #f8fafc;
+  --card: #ffffff;
+  --text: #0f172a;
+  --muted: #475569;
+  --border: #e2e8f0;
+  --header-bg: linear-gradient(135deg, var(--primary-dark), var(--primary));
+  --header-border: none;
+  --header-pad: 40px 20px;
+  --badge-bg: #ccfbf1;
+  --badge-color: var(--primary-dark);
+  --badge-border: none;
+  --badge-weight: 700;
+  --h2-border: #ccfbf1;
+  --card-border-width: 1px;
+  --card-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
+  --container-width: 920px;
+  --line-height: 1.75;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Cairo", Tahoma, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: var(--line-height);
+}
+
+header {
+  background: var(--header-bg);
+  color: #fff;
+  padding: var(--header-pad);
+  text-align: center;
+  border-bottom: var(--header-border);
+}
+
+header img {
+  width: 78px;
+  height: 78px;
+  border-radius: 20px;
+  border: 3px solid var(--accent);
+  margin-bottom: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+  object-fit: cover;
+}
+
+header h1 { margin: 0 0 8px; font-size: 27px; }
+header p { margin: 0; opacity: 0.92; font-size: 15px; }
+
+.container {
+  max-width: var(--container-width);
+  margin: 28px auto;
+  padding: 0 16px 48px;
+}
+
+.card {
+  background: var(--card);
+  border: var(--card-border-width) solid var(--border);
+  border-radius: 18px;
+  padding: 28px;
+  margin-bottom: 24px;
+  box-shadow: var(--card-shadow);
+}
+
+h2 {
+  color: var(--primary-dark);
+  margin-top: 0;
+  border-bottom: 2px solid var(--h2-border);
+  padding-bottom: 8px;
+}
+
+h3 { color: var(--primary); margin-bottom: 6px; }
+ul { padding-inline-start: 22px; }
+li { margin-bottom: 6px; }
+a { color: var(--primary); text-decoration: none; font-weight: 600; }
+a:hover { text-decoration: underline; }
+
+code {
+  background: #f1f5f9;
+  padding: 2px 6px;
+  border-radius: 6px;
+  font-size: 0.9em;
+}
+
+.en-section { direction: ltr; text-align: left; }
+
+.badge {
+  display: inline-block;
+  background: var(--badge-bg);
+  color: var(--badge-color);
+  border: var(--badge-border);
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: var(--badge-weight);
+  margin-bottom: 12px;
+}
+
+footer {
+  text-align: center;
+  color: var(--muted);
+  font-size: 13px;
+  padding: 24px;
+  border-top: 1px solid var(--border);
+}
+
+/* Per-app privacy policy themes */
+body[data-app="autobis-complete"] {
+  --primary: #1d4ed8;
+  --primary-dark: #1e3a8a;
+  --accent: #f59e0b;
+  --red-stamp: #dc2626;
+  --bg: #fefce8;
+  --border: #cbd5e1;
+  --header-bg: linear-gradient(135deg, #0f172a, var(--primary-dark), var(--primary));
+  --header-border: 4px solid var(--accent);
+  --header-pad: 42px 20px;
+  --badge-bg: #fef08a;
+  --badge-border: 1px solid var(--accent);
+  --badge-weight: 800;
+  --h2-border: #dbeafe;
+  --card-border-width: 2px;
+  --card-shadow: 0 6px 20px rgba(15, 23, 42, 0.06);
+  --container-width: 940px;
+}
+
+body[data-app="cairo-metro-guide"] {
+  --primary: #1d4ed8;
+  --primary-dark: #1d4ed8;
+  --badge-bg: #dbeafe;
+  --badge-color: #1e40af;
+  --h2-border: transparent;
+  padding: 24px;
+}
+body[data-app="cairo-metro-guide"] .container {
+  max-width: 900px;
+  margin: 0 auto;
+  background: #ffffff;
+  padding: 32px;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+}
+body[data-app="cairo-metro-guide"] .en-section {
+  margin-top: 40px;
+  padding-top: 32px;
+  border-top: 2px solid #e2e8f0;
+}
+body[data-app="cairo-metro-guide"] h2 {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+body[data-app="dosemint"] {
+  --primary: #0d9488;
+  --primary-dark: #065f46;
+  --header-pad: 36px 20px;
+  --badge-bg: #ccfbf1;
+  --h2-border: #ccfbf1;
+  --line-height: 1.7;
+}
+
+body[data-app="japandizer"] {
+  --primary: #e11d48;
+  --primary-dark: #9f1239;
+  --header-bg: linear-gradient(135deg, #1e1b4b, var(--primary-dark), var(--primary));
+  --badge-bg: #ffe4e6;
+  --h2-border: #ffe4e6;
+}
+
+body[data-app="mal-random-anime"] {
+  --primary: #9333ea;
+  --primary-dark: #581c87;
+  --accent: #f59e0b;
+  --header-bg: linear-gradient(135deg, #0f172a, var(--primary-dark), var(--primary));
+  --header-border: 4px solid var(--accent);
+  --header-pad: 42px 20px;
+  --badge-bg: #f3e8ff;
+  --badge-border: 1px solid #d8b4fe;
+  --badge-weight: 800;
+  --h2-border: #f3e8ff;
+}
+
+body[data-app="memory-cards"] {
+  --primary: #0d9488;
+  --primary-dark: #064e3b;
+  --accent: #f5c851;
+  --header-bg: linear-gradient(135deg, #051613, var(--primary-dark), var(--primary));
+  --header-border: 4px solid var(--accent);
+  --badge-bg: #fef3c7;
+  --badge-color: #78350f;
+  --badge-border: 1px solid #f59e0b;
+  --h2-border: #ccfbf1;
+}
+
+body[data-app="score-memory"] {
+  --primary: #0d9488;
+  --primary-dark: #064e3b;
+  --accent: #f59e0b;
+  --header-bg: linear-gradient(135deg, #061310, var(--primary-dark), var(--primary));
+  --header-border: 4px solid var(--accent);
+  --badge-bg: #ccfbf1;
+  --h2-border: #ccfbf1;
+}
+
+body[data-app="wimeco"] {
+  --primary: #4f46e5;
+  --primary-dark: #312e81;
+  --accent: #f59e0b;
+  --header-bg: linear-gradient(135deg, #0f172a, var(--primary-dark), var(--primary));
+  --badge-bg: #e0e7ff;
+  --h2-border: #e0e7ff;
+}

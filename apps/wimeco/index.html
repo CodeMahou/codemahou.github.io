@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WiMeCo v3.1 — Universal Windows Media, File Transfer &amp; PC Companion | Code Mahou</title>
+  <meta name="description" content="Control Spotify, YouTube, VLC, MPC-HC, PotPlayer, system volume, touchpad, and power timers on your Windows PC directly from your Android phone over Wi-Fi or Bluetooth." />
+  <link rel="icon" type="image/png" href="../../assets/wimeco-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="../../css/app-landing.css" />
+</head>
+<body data-app="wimeco">
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="../../index.html" class="brand-link">
+        <img src="../../assets/wimeco-icon.png" alt="WiMeCo Official Icon" onerror="this.src='../../assets/logo-main.png'" />
+        <span>Code Mahou • WiMeCo</span>
+      </a>
+      <div class="nav-actions">
+        <button type="button" class="btn-outline" id="langBtn">🌐 <span id="langLabel">عربي</span></button>
+        <button type="button" class="btn-outline" id="themeBtn" aria-label="Toggle Dark/Light Theme"><span id="themeIcon">☀️</span></button>
+        <a href="../../privacy/wimeco.html" class="btn-outline" data-i18n="navPrivacy">🛡️ Privacy Policy</a>
+        <a href="../../index.html" class="btn-outline" data-i18n="navHome">🏠 All Apps</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <div class="badge-pill">
+          <span>★</span>
+          <span data-i18n="heroBadge">WIMECO V3.1 • WINDOWS &amp; ANDROID REMOTE COMPANION SUITE</span>
+        </div>
+        <h1 data-i18n-html="heroTitle">
+          Control Any Media Player &amp; Your Windows PC <span class="gradient-text">From Your Phone.</span>
+        </h1>
+        <p class="hero-lead" data-i18n="heroLead">
+          Whether you are watching movies across the room on VLC or MPC-HC, streaming YouTube or Spotify on Chrome, or listening in bed — WiMeCo turns your Android phone into a fast, wireless media dashboard, touchpad, and sleep timer over Wi-Fi or Bluetooth.
+        </p>
+
+        <div class="cta-row">
+          <a href="../../downloads/WiMeCo-Windows.zip" download class="btn-download-win">
+            <span>💻</span>
+            <span data-i18n="btnDownloadWin">Download WiMeCo for Windows (.ZIP)</span>
+          </a>
+          <a href="https://play.google.com/store/apps/details?id=com.codemahou.wimico" target="_blank" rel="noopener" class="btn-playstore">
+            <span>▶</span>
+            <span data-i18n="btnPlayStore">Get Android App on Google Play</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="download-card">
+        <div class="wimeco-card-header">
+          <img src="../../assets/wimeco-icon.png" alt="WiMeCo Official App Icon" class="wimeco-card-icon" />
+          <h3 data-i18n="cardWinTitle">💻 WiMeCo Windows Companion v3.1</h3>
+        </div>
+        <p class="wimeco-card-desc" data-i18n="cardWinDesc">
+          Lightweight, portable desktop server with instant QR code pairing, UDP auto-discovery, 2-way file &amp; clipboard sync, and native Windows 10/11 SMTC media session integration.
+        </p>
+        <ul class="spec-list">
+          <li><span data-i18n="specVersion">Latest Version</span><strong>v3.1.0 Release</strong></li>
+          <li><span data-i18n="specPlatform">Supported OS</span><strong>Windows 10 / Windows 11 (64-bit)</strong></li>
+          <li><span data-i18n="specTransport">Connection Modes</span><strong>Wi-Fi (QR / Auto-Discovery) &amp; Bluetooth</strong></li>
+          <li><span data-i18n="specPlayers">Supported Players</span><strong>Spotify, YouTube, VLC, MPC, PotPlayer, All Browsers</strong></li>
+        </ul>
+        <a href="../../downloads/WiMeCo-Windows.zip" download class="btn-download-win btn-full">
+          <span data-i18n="btnDirectZip">⬇ Direct Download (WiMeCo-Windows.zip)</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- HOW TO USE / STEP-BY-STEP GUIDE -->
+    <section class="section" id="guide">
+      <h2 class="section-title" data-i18n="guideTitle">🚀 How to Connect &amp; Use WiMeCo</h2>
+      <p class="section-sub" data-i18n="guideSub">Set up wireless control between your Android phone and Windows PC in less than 30 seconds.</p>
+
+      <div class="grid-3">
+        <div class="card">
+          <h3 data-i18n="step1Title">1. Run WiMeCo on Windows</h3>
+          <ol>
+            <li data-i18n="step1_1">Download <strong>WiMeCo-Windows.zip</strong> above and extract the folder on your PC.</li>
+            <li data-i18n="step1_2">Launch <strong>WiMeCo.exe</strong>. A QR Code and a 4-digit Pairing PIN will appear on the main screen.</li>
+            <li data-i18n="step1_3">If Windows Firewall prompts you, allow access on Private/Local networks so your phone can reach your PC.</li>
+          </ol>
+        </div>
+
+        <div class="card">
+          <h3 data-i18n="step2Title">2. Connect via Wi-Fi (Recommended)</h3>
+          <ol>
+            <li data-i18n="step2_1">Connect your Android phone and Windows PC to the same Wi-Fi network.</li>
+            <li data-i18n="step2_2">Open the WiMeCo Android app and tap the central <strong>Connect</strong> button.</li>
+            <li data-i18n="step2_3">Choose <strong>Scan QR Code from PC Screen</strong> for instant 1-second pairing, or select <strong>Auto-Discover PC on Wi-Fi Network</strong> and enter the 4-digit PIN.</li>
+          </ol>
+        </div>
+
+        <div class="card">
+          <h3 data-i18n="step3Title">3. Or Connect via Bluetooth</h3>
+          <ol>
+            <li data-i18n="step3_1">Turn on Bluetooth on both your Windows PC and Android phone, and pair them once in Bluetooth settings.</li>
+            <li data-i18n="step3_2">In the WiMeCo Android app, tap <strong>Connect</strong> &rarr; <strong>Connect via Bluetooth</strong> and select your PC.</li>
+            <li data-i18n="step3_3"><em>Note:</em> Over Bluetooth, WiMeCo automatically uses compact album art thumbnails so playback commands respond with zero lag.</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES OVERVIEW -->
+    <section class="section">
+      <h2 class="section-title" data-i18n="featTitle">✨ Complete Feature Suite</h2>
+      <p class="section-sub" data-i18n="featSub">Everything you need for couch or bedside PC control — plus an cross-platform Pro unlock.</p>
+
+      <div class="grid-3">
+        <div class="card">
+          <h3 data-i18n="f1Title">🎵 Universal Media &amp; Audio</h3>
+          <ul>
+            <li data-i18n="f1_1">Live Song/Video Title, Artist &amp; Blurred Album Art Cover.</li>
+            <li data-i18n="f1_2">Play / Pause, Next / Previous Track, and Swipe Album Art gestures.</li>
+            <li data-i18n="f1_3">Fast <strong>-10s / +10s</strong> skip buttons &amp; <strong>Fullscreen (F)</strong> toggle.</li>
+            <li data-i18n="f1_4">Master Windows Volume Slider (0–100%) &amp; Instant Mute Toggle.</li>
+            <li data-i18n="f1_5">Send text to PC Clipboard or open any URL directly in your PC browser.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3><span data-i18n="f2Title">🖱 Remote Touchpad &amp; Cinema</span> <span class="pro-tag">PRO ★</span></h3>
+          <ul>
+            <li data-i18n="f2_1"><strong>Interactive Timeline Seekbar:</strong> Jump to any exact second in your song or movie.</li>
+            <li data-i18n="f2_2"><strong>Multi-App Session Switcher:</strong> Switch between Spotify, Chrome/YouTube, and VLC from your phone.</li>
+            <li data-i18n="f2_3"><strong>Remote PC Touchpad &amp; Keyboard:</strong> Control the PC mouse cursor, Left/Right click, type text, or run a 1-tap YouTube search.</li>
+            <li data-i18n="f2_4"><strong>Movie Player Shortcuts:</strong> Toggle Subtitles (V/C), cycle Audio Tracks (B), change Aspect Ratio (A), or close the player (Alt+F4).</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3><span data-i18n="f3Title">⏱ Smart Timers &amp; Lock Screen</span> <span class="pro-tag">PRO ★</span></h3>
+          <ul>
+            <li data-i18n="f3_1"><strong>Pause Media Only Timer:</strong> Automatically pause playback after 15, 30, or 60 minutes without shutting down your PC.</li>
+            <li data-i18n="f3_2"><strong>PC Sleep &amp; Shutdown Timer:</strong> Schedule PC Sleep or Shutdown, or immediately Lock Screen / Turn Off Monitor.</li>
+            <li data-i18n="f3_3"><strong>Lock-Screen Media Notification &amp; Home Screen Widget:</strong> Control your PC without even opening the app.</li>
+            <li data-i18n="f3_4"><strong>One Pro Subscription Unlocks Both:</strong> Subscribing on Android (or watching a Rewarded Ad for a 6-hour Free Pro Pass) unlocks Pro features on both Android &amp; Windows!</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 <strong>Code Mahou</strong> — WiMeCo (`com.codemahou.wimico`).</p>
+    <p class="mt-8">
+      <a href="../../index.html">Code Mahou Studio</a> •
+      <a href="../../privacy/wimeco.html">Privacy Policy</a> •
+      <a href="../../downloads/WiMeCo-Windows.zip" download>Download Windows ZIP</a> •
+      <a href="https://play.google.com/store/apps/details?id=com.codemahou.wimico" target="_blank" rel="noopener">Google Play</a>
+    </p>
+  </footer>
+
+  <script src="../../js/app-page.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
