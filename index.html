@@ -143,18 +143,38 @@
       </ul>
 
       <div class="nav-controls">
-        <button type="button" class="control-btn" id="replayIntroBtn" aria-label="Replay Studio Intro" title="Replay Studio Intro">
-          <span aria-hidden="true">▶</span>
+        <button type="button" class="control-btn icon-only-btn" id="replayIntroBtn" aria-label="Replay Studio Intro" title="Replay Studio Intro">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M8 5.14v13.72a1 1 0 0 0 1.5.86l11-6.86a1 1 0 0 0 0-1.72l-11-6.86A1 1 0 0 0 8 5.14z"/>
+          </svg>
         </button>
         <button type="button" class="control-btn" id="langToggleBtn" aria-label="Switch Language">
-          <span>🌐</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"/>
+            <path d="M2 12h20"/>
+            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+          </svg>
           <span id="langToggleLabel">عربي</span>
         </button>
-        <button type="button" class="control-btn" id="themeToggleBtn" aria-label="Toggle Dark/Light Theme">
-          <span id="themeToggleIcon">☀️</span>
+        <button type="button" class="control-btn icon-only-btn" id="themeToggleBtn" aria-label="Toggle Dark/Light Theme">
+          <span id="themeToggleIcon" class="btn-svg-icon" aria-hidden="true"></span>
+        </button>
+        <button type="button" class="control-btn icon-only-btn mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu" aria-expanded="false" aria-controls="mobileNavDrawer">
+          <svg class="menu-icon-open" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+          <svg class="menu-icon-close" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M6 6l12 12M18 6L6 18"/>
+          </svg>
         </button>
       </div>
     </div>
+    <nav class="mobile-nav-drawer" id="mobileNavDrawer" aria-label="Mobile Navigation">
+      <a href="#apps" data-i18n="navApps">Applications</a>
+      <a href="#philosophy" data-i18n="navPhilosophy">Our Philosophy</a>
+      <a href="#policies" data-i18n="navPolicies">Privacy &amp; Legal</a>
+      <a href="https://play.google.com/store/apps/dev?id=6027673868430212753" target="_blank" rel="noopener noreferrer" data-i18n="footerPlayDev">Google Play Studio</a>
+    </nav>
   </header>
 
   <!-- ================= HERO & STUDIO COVER HEADER ================= -->
@@ -162,13 +182,6 @@
     <div class="hero-wrapper">
       <!-- Atmospheric Hero Cover Backdrop -->
       <div class="hero-cover-backdrop" aria-hidden="true"></div>
-
-      <!-- Panoramic Studio Cover Banner -->
-      <div class="studio-cover-stage">
-        <div class="studio-cover-frame">
-          <img src="./assets/featured-cover.png" alt="Code Mahou — Crafting Digital Magic in Code" />
-        </div>
-      </div>
 
       <section class="hero">
         <div class="hero-content">
@@ -258,9 +271,10 @@
 
         <div class="filter-bar" role="tablist" aria-label="Filter applications by category">
           <button type="button" class="filter-btn active" data-filter="all" data-i18n="filterAll">All Apps (8)</button>
+          <button type="button" class="filter-btn" data-filter="games" data-i18n="filterGames">Games (3)</button>
+          <button type="button" class="filter-btn" data-filter="culture" data-i18n="filterCulture">Japanese &amp; Anime (2)</button>
           <button type="button" class="filter-btn" data-filter="health" data-i18n="filterHealth">Health &amp; Care</button>
           <button type="button" class="filter-btn" data-filter="transit" data-i18n="filterTransit">Navigation &amp; Transit</button>
-          <button type="button" class="filter-btn" data-filter="culture" data-i18n="filterCulture">Games &amp; Anime</button>
           <button type="button" class="filter-btn" data-filter="utility" data-i18n="filterUtility">Pro Utilities</button>
         </div>
       </div>
@@ -282,24 +296,38 @@
       </div>
 
       <div class="pillars-grid">
-        <div class="pillar-card">
-          <div class="pillar-icon">🛡️</div>
+        <div class="pillar-card reveal-on-scroll">
+          <div class="pillar-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              <path d="M9 12l2 2 4-4"/>
+            </svg>
+          </div>
           <h3 data-i18n="pillar1Title">Privacy-First Architecture</h3>
           <p data-i18n="pillar1Desc">
             Your personal data belongs on your device. From medication schedules in DoseMint to GPS station lookups in Cairo Metro Guide, core processing happens locally on your phone.
           </p>
         </div>
 
-        <div class="pillar-card">
-          <div class="pillar-icon">✨</div>
+        <div class="pillar-card reveal-on-scroll">
+          <div class="pillar-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 3l1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2L12 3z"/>
+              <path d="M19 3v4M21 5h-4M5 17v3M6.5 18.5h-3"/>
+            </svg>
+          </div>
           <h3 data-i18n="pillar2Title">High-Class UI &amp; Intuition</h3>
           <p data-i18n="pillar2Desc">
             True magic feels effortless. We obsess over clean typography, bilingual accessibility, dark-mode comfort, and zero-clutter workflows.
           </p>
         </div>
 
-        <div class="pillar-card">
-          <div class="pillar-icon">⚡</div>
+        <div class="pillar-card reveal-on-scroll">
+          <div class="pillar-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+            </svg>
+          </div>
           <h3 data-i18n="pillar3Title">Native Android Reliability</h3>
           <p data-i18n="pillar3Desc">
             Whether firing exact-time medication alarms, calculating metro fares offline, or discovering your next anime, our apps are optimized for speed and battery efficiency.
@@ -320,166 +348,77 @@
         </div>
       </div>
 
-      <div class="legal-grid">
-        <a href="./privacy/dosemint.html" class="legal-card">
-          <div class="legal-info">
-            <h3>DoseMint: Pill &amp; Med Reminder — Privacy Policy</h3>
-            <p>com.codemahou.dosemint • AR / EN</p>
-          </div>
-          <span class="legal-badge" data-i18n="viewDoc">View Policy &rarr;</span>
-        </a>
-
-        <a href="./apps/dosemint/" class="legal-card">
-          <div class="legal-info">
-            <h3>DoseMint: Pill &amp; Med Reminder — Official App Page &amp; Guide</h3>
-            <p>apps/dosemint/ • AR / EN</p>
-          </div>
-          <span class="legal-badge">App Page &rarr;</span>
-        </a>
-
-        <a href="./privacy/cairo-metro-guide.html" class="legal-card">
-          <div class="legal-info">
-            <h3>Cairo Metro Guide: Map &amp; Fare — Privacy Policy</h3>
-            <p>com.codemahou.cairometroguide • AR / EN</p>
-          </div>
-          <span class="legal-badge" data-i18n="viewDoc">View Policy &rarr;</span>
-        </a>
-
-        <a href="./apps/cairo-metro-guide/" class="legal-card">
-          <div class="legal-info">
-            <h3>Cairo Metro Guide: Map &amp; Fare — Official App Page &amp; Guide</h3>
-            <p>apps/cairo-metro-guide/ • AR / EN</p>
-          </div>
-          <span class="legal-badge">App Page &rarr;</span>
-        </a>
-
-        <a href="./privacy/japandizer.html" class="legal-card">
-          <div class="legal-info">
-            <h3>Japandizer: Learn Easy Japanese — Privacy Policy</h3>
-            <p>com.codemahou.japandizer • AR / EN</p>
-          </div>
-          <span class="legal-badge" data-i18n="viewDoc">View Policy &rarr;</span>
-        </a>
-
-        <a href="./apps/japandizer/" class="legal-card">
-          <div class="legal-info">
-            <h3>Japandizer: Learn Easy Japanese — Official App Page &amp; Guide</h3>
-            <p>apps/japandizer/ • AR / EN</p>
-          </div>
-          <span class="legal-badge">App Page &rarr;</span>
-        </a>
-
-        <a href="./privacy/wimeco.html" class="legal-card">
-          <div class="legal-info">
-            <h3>WiMeCo: Windows Media Controller — Privacy Policy</h3>
-            <p>com.codemahou.wimico • AR / EN</p>
-          </div>
-          <span class="legal-badge" data-i18n="viewDoc">View Policy &rarr;</span>
-        </a>
-
-        <a href="./apps/wimeco/" class="legal-card">
-          <div class="legal-info">
-            <h3>WiMeCo v3.0 — Official Guide &amp; Windows Client Download</h3>
-            <p>downloads/WiMeCo-Windows.zip • AR / EN</p>
-          </div>
-          <span class="legal-badge">Download &amp; Guide &rarr;</span>
-        </a>
-
-        <a href="./privacy/autobis-complete.html" class="legal-card">
-          <div class="legal-info">
-            <h3>Autobis Complete: Scattergories Notebook — Privacy Policy</h3>
-            <p>com.codemahou.autobis_complete • AR / EN</p>
-          </div>
-          <span class="legal-badge" data-i18n="viewDoc">View Policy &rarr;</span>
-        </a>
-
-        <a href="./apps/autobis-complete/" class="legal-card">
-          <div class="legal-info">
-            <h3>أوتوبيس كومبليت (Autobis Complete) — Official Game Page</h3>
-            <p>apps/autobis-complete/ • AR / EN</p>
-          </div>
-          <span class="legal-badge">Game Page &rarr;</span>
-        </a>
-
-        <a href="./privacy/mal-random-anime.html" class="legal-card">
-          <div class="legal-info">
-            <h3>MAL Random Anime — Privacy Policy</h3>
-            <p>com.codemahou.malrandomanime • AR / EN</p>
-          </div>
-          <span class="legal-badge" data-i18n="viewDoc">View Policy &rarr;</span>
-        </a>
-
-        <a href="./apps/mal-random-anime/" class="legal-card">
-          <div class="legal-info">
-            <h3>MAL Random Anime — Official App Page &amp; Guide</h3>
-            <p>apps/mal-random-anime/ • AR / EN</p>
-          </div>
-          <span class="legal-badge">App Page &rarr;</span>
-        </a>
-
-        <a href="./privacy/score-memory.html" class="legal-card">
-          <div class="legal-info">
-            <h3>Score Memory: Game Scorekeeper — Privacy Policy</h3>
-            <p>com.codemahou.score_memory • AR / EN</p>
-          </div>
-          <span class="legal-badge" data-i18n="viewDoc">View Policy &rarr;</span>
-        </a>
-
-        <a href="./apps/score-memory/" class="legal-card">
-          <div class="legal-info">
-            <h3>سكور ميموري (Score Memory) — Official App Page &amp; Guide</h3>
-            <p>apps/score-memory/ • AR / EN</p>
-          </div>
-          <span class="legal-badge">App Page &rarr;</span>
-        </a>
-
-        <a href="./privacy/memory-cards.html" class="legal-card">
-          <div class="legal-info">
-            <h3>Royal Memory Cards: PvP Match — Privacy Policy</h3>
-            <p>com.codemahou.memorycards • AR / EN</p>
-          </div>
-          <span class="legal-badge" data-i18n="viewDoc">View Policy &rarr;</span>
-        </a>
-
-        <a href="./apps/memory-cards/" class="legal-card">
-          <div class="legal-info">
-            <h3>كروت الذاكرة الملكية (Royal Memory Cards) — Official Game Page</h3>
-            <p>apps/memory-cards/ • AR / EN</p>
-          </div>
-          <span class="legal-badge">Game Page &rarr;</span>
-        </a>
-      </div>
+      <!-- Dynamic Privacy Policy Cards Container -->
+      <div class="legal-grid" id="legalGrid"></div>
     </section>
   </main>
 
   <!-- ================= FOOTER ================= -->
   <footer>
-    <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand-col">
+        <a href="#" class="footer-brand-link" dir="ltr">
+          <img src="./assets/logo-main.png" alt="Code Mahou Emblem" onerror="this.src='./assets/favicon.svg'" />
+          <span>Code<strong>Mahou</strong></span>
+        </a>
+        <p class="footer-tagline" data-i18n="footerTagline">
+          Independent mobile app studio crafting privacy-first Android apps &amp; digital magic.
+        </p>
+        <a href="https://play.google.com/store/apps/dev?id=6027673868430212753" target="_blank" rel="noopener noreferrer" class="footer-dev-btn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M3.609 1.814L13.792 12 3.61 22.186a1.76 1.76 0 0 1-.61-1.34V3.154c0-.517.225-.996.609-1.34zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.198l2.807 1.626a1.47 1.47 0 0 1 0 2.53l-2.808 1.626L15.206 12l2.492-2.491zM5.864 2.658L16.802 8.99l-2.303 2.303-8.635-8.635z"/>
+          </svg>
+          <span data-i18n="footerPlayDev">Google Play Studio</span>
+        </a>
+      </div>
+
+      <div class="footer-col">
+        <h3 class="footer-col-title" data-i18n="footerAppsHeading">Applications</h3>
+        <ul class="footer-list">
+          <li><a href="./apps/dosemint/">DoseMint</a></li>
+          <li><a href="./apps/cairo-metro-guide/">Cairo Metro Guide</a></li>
+          <li><a href="./apps/japandizer/">Japandizer</a></li>
+          <li><a href="./apps/mal-random-anime/">MAL Random Anime</a></li>
+          <li><a href="./apps/wimeco/">WiMeCo Windows App</a></li>
+          <li><a href="./apps/autobis-complete/">Autobis Complete</a></li>
+          <li><a href="./apps/score-memory/">Score Memory</a></li>
+          <li><a href="./apps/memory-cards/">Royal Memory Cards</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3 class="footer-col-title" data-i18n="footerLegalHeading">Privacy &amp; Legal</h3>
+        <ul class="footer-list">
+          <li><a href="./privacy/dosemint.html">DoseMint Policy</a></li>
+          <li><a href="./privacy/cairo-metro-guide.html">Cairo Metro Policy</a></li>
+          <li><a href="./privacy/japandizer.html">Japandizer Policy</a></li>
+          <li><a href="./privacy/mal-random-anime.html">MAL Anime Policy</a></li>
+          <li><a href="./privacy/wimeco.html">WiMeCo Policy</a></li>
+          <li><a href="./privacy/autobis-complete.html">Autobis Policy</a></li>
+          <li><a href="./privacy/score-memory.html">Score Memory Policy</a></li>
+          <li><a href="./privacy/memory-cards.html">Memory Cards Policy</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
       <div class="footer-copy">
         &copy; 2026 <strong>Code Mahou</strong>. <span data-i18n="footerRights">All rights reserved. Crafted with Digital Magic.</span>
       </div>
-      <div class="footer-links">
+      <div class="footer-bottom-links">
         <a href="#apps" data-i18n="navApps">Applications</a>
         <a href="#philosophy" data-i18n="navPhilosophy">Our Philosophy</a>
-        <a href="./apps/dosemint/">DoseMint</a>
-        <a href="./apps/cairo-metro-guide/">Cairo Metro Guide</a>
-        <a href="./apps/japandizer/">Japandizer</a>
-        <a href="./apps/score-memory/">Score Memory</a>
-        <a href="./apps/memory-cards/">Royal Memory Cards</a>
-        <a href="./apps/wimeco/">WiMeCo Windows App</a>
-        <a href="./apps/autobis-complete/">Autobis Complete</a>
-        <a href="./apps/mal-random-anime/">MAL Random Anime</a>
-        <a href="./privacy/memory-cards.html">Memory Cards Policy</a>
-        <a href="./privacy/score-memory.html">Score Memory Policy</a>
-        <a href="./privacy/autobis-complete.html">Autobis Policy</a>
-        <a href="./privacy/mal-random-anime.html">MAL Anime Policy</a>
-        <a href="./privacy/wimeco.html">WiMeCo Policy</a>
-        <a href="./privacy/dosemint.html">DoseMint Policy</a>
-        <a href="./privacy/cairo-metro-guide.html">Cairo Metro Policy</a>
-        <a href="./privacy/japandizer.html">Japandizer Policy</a>
+        <a href="#policies" data-i18n="navPolicies">Privacy &amp; Legal</a>
       </div>
     </div>
   </footer>
+
+  <!-- Back to Top Button -->
+  <button type="button" id="backToTopBtn" class="back-to-top" aria-label="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M12 19V5M5 12l7-7 7 7"/>
+    </svg>
+  </button>
 
   <!-- Toast Notification -->
   <div id="copyToast" class="toast" role="status" aria-live="polite">Package ID copied!</div>

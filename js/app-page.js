@@ -62,12 +62,72 @@
 
     setLang(lang);
     initShotLightbox();
+    initScrollReveal();
+    initWandTrail();
 
     return {
       getLang: function () { return lang; },
       setLang: setLang
     };
   };
+
+  function initWandTrail() {
+    const reduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const fine = window.matchMedia && window.matchMedia("(pointer: fine)").matches;
+    if (reduced || !fine) return;
+
+    let lastTime = 0;
+    let lastX = -999;
+    let lastY = -999;
+    const chars = ["✦", "✧", "⋆"];
+    const tints = ["", "is-cyan", "is-violet"];
+
+    document.addEventListener("mousemove", e => {
+      if (e.target && e.target.closest && e.target.closest("a")) return;
+      const now = performance.now();
+      if (now - lastTime < 48) return;
+
+      const dx = e.clientX - lastX;
+      const dy = e.clientY - lastY;
+      if (dx * dx + dy * dy < 256) return;
+
+      lastTime = now;
+      lastX = e.clientX;
+      lastY = e.clientY;
+
+      const star = document.createElement("span");
+      const tint = tints[Math.floor(Math.random() * tints.length)];
+      star.className = "wand-trail-star" + (tint ? " " + tint : "");
+      star.textContent = chars[Math.floor(Math.random() * chars.length)];
+      star.style.left = `${e.clientX + (Math.random() * 6 - 3)}px`;
+      star.style.top = `${e.clientY + (Math.random() * 6 - 3)}px`;
+      document.body.appendChild(star);
+
+      setTimeout(() => star.remove(), 620);
+    }, { passive: true });
+  }
+
+  function initScrollReveal() {
+    const targets = document.querySelectorAll(".card, .feat-card, .shot-card, .stat-tile");
+    if (!targets.length) return;
+    const reduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (reduced || !("IntersectionObserver" in window)) return;
+
+    document.documentElement.classList.add("js-reveal-ready");
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("is-visible");
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.08, rootMargin: "0px 0px -24px 0px" });
+
+    targets.forEach(el => {
+      el.classList.add("reveal-on-scroll");
+      observer.observe(el);
+    });
+  }
 
   function initShotLightbox() {
     const imgs = Array.from(document.querySelectorAll(".shot-card img"));
