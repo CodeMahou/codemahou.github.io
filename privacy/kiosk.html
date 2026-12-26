@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kiosk Privacy Policy | سياسة الخصوصية لتطبيق كشك</title>
+  <link rel="icon" type="image/png" href="../assets/kiosk-icon.png" />
+  <link rel="stylesheet" href="../css/privacy.css" />
+</head>
+<body data-app="kiosk">
+  <header>
+    <img src="../assets/kiosk-icon.png" alt="Kiosk Icon" onerror="this.style.display='none'" />
+    <h1>Kiosk (كشك) — Privacy Policy | سياسة الخصوصية</h1>
+    <p>Package: com.codemahou.kiosk • Developer: Code Mahou • Effective Date: December 26, 2026</p>
+  </header>
+
+  <div class="container">
+    <!-- ARABIC SECTION -->
+    <div class="card" dir="rtl">
+      <span class="badge">النسخة العربية</span>
+      <h2>سياسة الخصوصية لتطبيق كشك — Kiosk (<code>com.codemahou.kiosk</code>)</h2>
+      <p>
+        طوّر استوديو <strong>Code Mahou</strong> تطبيق <strong>كشك (Kiosk: Offline POS &amp; Shop Manager)</strong> لنظام أندرويد. نحن نضع خصوصية متجرك وأمان بياناتك التجارية في مقدمة أولوياتنا، ونلتزم بالشفافية الكاملة وفقاً لسياسات متجر Google Play. توضح هذه الوثيقة كيفية تعامل التطبيق مع البيانات والصلاحيات والخدمات السحابية الاختيارية.
+      </p>
+
+      <h3>1. عدم إلزامية إنشاء حساب والتخزين المحلي أولاً (Local-First Storage)</h3>
+      <ul>
+        <li>لا يتطلب التطبيق إنشاء حساب شخصي للعمل اليومي؛ يمكنك استخدام نقطة البيع (POS) وإدارة المحل بالكامل بدون إنترنت.</li>
+        <li>تُحفظ جميع بيانات متجرك (المنتجات، المخزون متعدد الوحدات، الأسعار، الفئات، المبيعات، المرتجعات، ورديات درج النقدية، العملاء، الموردون، دفاتر الديون والأقساط، صور المنتجات، وإعدادات وتصميم الفواتير) <strong>محلياً داخل قاعدة بيانات SQLite على جهازك فقط</strong>، مع تعطيل النسخ التلقائي لنظام أندرويد (<code>android:allowBackup="false"</code>) لحماية بياناتك التجارية.</li>
+        <li>يُحفظ الرقم السري للمالك (PIN) وإعدادات قفل وضع الكاشير بأمان محلياً على جهازك باستخدام <code>flutter_secure_storage</code> والمصادقة البيومترية (<code>USE_BIOMETRIC</code>). لا يقوم استوديو Code Mahou بجمع أو بيع بيانات مبيعاتك أو عملائك على أي خوادم خارجية.</li>
+      </ul>
+
+      <h3>2. جهات الاتصال، الاتصال المباشر ومشاركة واتساب (صفر صلاحيات حساسة)</h3>
+      <ul>
+        <li>لا يطلب تطبيق كشك صلاحيات حساسة مثل <code>READ_CONTACTS</code> أو <code>WRITE_CONTACTS</code> أو <code>CALL_PHONE</code>.</li>
+        <li><strong>اختيار عميل من جهات الاتصال:</strong> يعتمد التطبيق على منتقي النظام الرسمي في أندرويد (<code>ACTION_PICK</code>)، فلا يصل إلا إلى الاسم ورقم الهاتف الخاصين بجهة الاتصال الوحيدة التي تختارها أنت يدوياً.</li>
+        <li><strong>الاتصال الهاتفي وإضافة جهة اتصال:</strong> يستخدم التطبيق تطبيق الهاتف والاتصال الافتراضي في أندرويد (<code>ACTION_DIAL</code> / <code>tel:</code>) لفتح الرقم دون إجراء المكالمات تلقائياً، وتطبيق جهات الاتصال الرسمي (<code>ACTION_INSERT</code>) عند رغبتك في حفظ عميل جديد.</li>
+        <li><strong>مشاركة الفواتير وكشوف الحساب عبر واتساب:</strong> تُنشأ صور الفواتير (PNG) مؤقتاً في مجلد الكاش الخاص بالتطبيق وتُشارك بأمان عبر <code>KioskFileProvider</code> (<code>FileProvider</code>) وروابط أو نوايا واتساب الرسمية (<code>com.whatsapp</code> / <code>com.whatsapp.w4b</code>).</li>
+      </ul>
+
+      <h3>3. الخدمات السحابية والذكاء الاصطناعي الاختيارية</h3>
+      <ul>
+        <li><strong>النسخ الاحتياطي التلقائي عبر Google Drive (ميزة اختيارية للنسخة الاحترافية Pro):</strong> عند تفعيلك للربط بحساب Google، تُرفع نسخة احتياطية من قاعدة بياناتك محلياً إلى مساحتك الخاصة والمخفية في <code>appDataFolder</code> (نطاق <code>drive.appdata</code>). لا يمكن لـ Code Mahou الوصول إلى كلمة مرور حسابك أو الاطلاع على ملفاتك الأخرى في Google Drive. كما يتوفر النسخ الاحتياطي والاستعادة اليدوية محلياً بصيغة JSON.</li>
+        <li><strong>فاتورة بالصور بالذكاء الاصطناعي والبحث الذكي عن الباركود (اختياري):</strong> عند ضغطك يدوياً على ميزة مسح المنتجات أو فاتورة المورد بالصور، تُرسل الصورة عبر اتصال مشفّر (HTTPS/TLS) إلى <strong>Firebase AI Logic (Gemini)</strong> (المحمية بواسطة <strong>Firebase App Check / Google Play Integrity</strong>) لغرض التعرّف على الأصناف والكميات والأسعار فقط، ولا تُخزّن الصور بشكل دائم لدى Code Mahou. وعند البحث اليدوي عن باركود غير معروف، يُرسل رقم الباركود إلى قواعد بيانات عامة مفتوحة (<strong>Open Food/Products/Beauty/Pet Food Facts</strong>، <strong>UPCitemdb</strong>، و<strong>Go-UPC</strong>) لجلب اسم المنتج وصورته.</li>
+        <li><strong>الإشعارات السحابية والتذكيرات المحلية:</strong> يستخدم التطبيق <strong>Firebase Cloud Messaging (FCM)</strong> عبر معرّف الجهاز (FCM Token) وموضوع اللغة (<code>kiosk_lang_*</code>) لإرسال إشعارات اختيارية عن التحديثات والمزايا الجديدة، بينما تعمل تذكيرات الأقساط والدفعات محلياً على الجهاز بالكامل.</li>
+        <li><strong>كتالوج تطبيقات الاستوديو:</strong> قد يجلب التطبيق قائمة تطبيقات Code Mahou للقراءة فقط عبر HTTPS من <code>codemahou.github.io/apps.json</code> دون إرسال أي بيانات شخصية.</li>
+      </ul>
+
+      <h3>4. صلاحيات الجهاز والغرض الدقيق منها</h3>
+      <ul>
+        <li><strong>الكاميرا (<code>CAMERA</code>):</strong> لمسح الباركود، والتقاط صور المنتجات، وميزة فاتورة بالصور (AI).</li>
+        <li><strong>الميكروفون (<code>RECORD_AUDIO</code>):</strong> للبحث الصوتي الاختياري عن المنتجات عبر خدمة التعرّف على الكلام في أندرويد؛ لا يقوم التطبيق بتسجيل أو تخزين أي مقاطع صوتية.</li>
+        <li><strong>البلوتوث (<code>BLUETOOTH_SCAN</code> بوسم <code>neverForLocation</code>، <code>BLUETOOTH_CONNECT</code>، بالإضافة إلى <code>BLUETOOTH</code> و<code>BLUETOOTH_ADMIN</code> على أندرويد 11 وأقل):</strong> حصرياً للاتصال بطابعات الفواتير الحرارية (58mm/80mm)؛ لا يجمع التطبيق أو يحدد موقعك الجغرافي إطلاقاً.</li>
+        <li><strong>المصادقة البيومترية (<code>USE_BIOMETRIC</code>):</strong> لفتح قفل المالك أو وضع الكاشير بالبصمة محلياً.</li>
+        <li><strong>الإشعارات وإعادة التشغيل (<code>POST_NOTIFICATIONS</code>، <code>RECEIVE_BOOT_COMPLETED</code>):</strong> لجدولة تذكيرات السداد والأقساط وإشعارات التطبيق وإعادتها بعد إعادة تشغيل الهاتف.</li>
+        <li><strong>الإنترنت والاهتزاز (<code>INTERNET</code>، <code>VIBRATE</code>):</strong> للميزات السحابية والبحث عن الباركود والإعلانات في النسخة المجانية، ولتأكيد مسح الباركود بالاهتزاز.</li>
+      </ul>
+
+      <h3>5. الإعلانات في النسخة المجانية (Google AdMob)</h3>
+      <ul>
+        <li>تعرض النسخة المجانية إعلانات عبر <strong>Google AdMob</strong> تشمل: إعلانات بانر، وإعلانات Native متقدمة (مع <code>MediaView</code>)، وإعلانات بينية (مقيدة بفترة انتظار زمنية ولا تظهر أبداً أثناء إتمام عملية البيع)، وإعلانات فتح التطبيق (مقيدة بفترة انتظار)، وإعلانات بمكافأة أو بينية بمكافأة اختيارية (للحصول على محاولات AI إضافية).</li>
+        <li>قد تجمع حزمة Google Mobile Ads SDK معرّف الإعلانات الخاص بالجهاز (Advertising ID) وبيانات التشخيص والتفاعل لعرض الإعلانات وقياس أدائها ومكافحة الاحتيال وفقاً لسياسة خصوصية Google.</li>
+        <li>تزيل باقة <strong>Kiosk Pro</strong> جميع الإعلانات نهائياً.</li>
+      </ul>
+
+      <h3>6. الاشتراكات داخل التطبيق (Google Play Billing)</h3>
+      <ul>
+        <li>يتيح التطبيق اشتراكات اختيارية متجددة تلقائياً لباقة <strong>Kiosk Pro</strong>: شهري (<code>kiosk_pro_monthly</code>)، ربع سنوي (<code>kiosk_pro_quarterly</code>)، نصف سنوي (<code>kiosk_pro_semiannual</code>)، وسنوي (<code>kiosk_pro_yearly</code>).</li>
+        <li>تتم جميع عمليات الدفع والتجديد والإلغاء حصرياً وبأمان عبر <strong>Google Play Billing</strong>. لا يصل استوديو Code Mahou أبداً إلى أرقام بطاقاتك البنكية أو تفاصيل الدفع.</li>
+      </ul>
+
+      <h3>7. روابط سياسات الخصوصية للجهات الخارجية</h3>
+      <ul>
+        <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">سياسة خصوصية Google وGoogle Drive</a></li>
+        <li><a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener">معلومات خصوصية Google AdMob</a></li>
+        <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">سياسة الخصوصية والأمان لـ Google Firebase</a></li>
+        <li><a href="https://world.openfoodfacts.org/privacy" target="_blank" rel="noopener">سياسة خصوصية Open Food Facts</a></li>
+      </ul>
+
+      <h3>8. خصوصية الأطفال، حذف البيانات، والتواصل معنا</h3>
+      <ul>
+        <li>التطبيق موجه لأصحاب المتاجر والأعمال (جمهور عام) ولا يستهدف الأطفال دون سن 13 عاماً ولا يجمع منهم بيانات شخصية عمداً.</li>
+        <li>يمكنك حذف جميع بيانات متجرك المحلية نهائياً في أي وقت عبر مسح بيانات التطبيق من إعدادات أندرويد أو إلغاء تثبيت التطبيق. كما يمكنك حذف أو إدارة ملفات النسخ الاحتياطي السحابية من إعدادات حسابك في Google Drive.</li>
+        <li>لطلبات حذف البيانات أو أي استفسار يخص الخصوصية والدعم الفني، يرجى التواصل معنا عبر البريد الإلكتروني: <a href="mailto:world.nice44@gmail.com">world.nice44@gmail.com</a> أو زيارة صفحة التطبيق الرسمية: <a href="../apps/kiosk/">https://codemahou.github.io/apps/kiosk/</a>.</li>
+      </ul>
+    </div>
+
+    <!-- ENGLISH SECTION -->
+    <div class="card en-section" dir="ltr">
+      <span class="badge">English Version</span>
+      <h2>Privacy Policy for Kiosk (<code>com.codemahou.kiosk</code>)</h2>
+      <p>
+        <strong>Code Mahou</strong> built the <strong>Kiosk: Offline POS &amp; Shop Manager</strong> application for Android. We respect your privacy and are committed to transparent data practices in compliance with Google Play Developer Program Policies. This Privacy Policy explains how local data, device permissions, optional cloud/AI features, ads, and subscriptions are handled when you use Kiosk.
+      </p>
+
+      <h3>1. No Mandatory Account &amp; Local-First Storage</h3>
+      <ul>
+        <li>No account registration is required to use Kiosk. Core POS checkout, inventory, ledgers, and reporting work completely offline.</li>
+        <li>All shop records (products, multi-unit inventory, prices, categories, sales, returns, cash drawer shifts, customers, suppliers, credit/debt ledgers, payment installments, product images, and receipt branding settings) are stored <strong>locally on your device in an internal SQLite database</strong>. Android auto-backup is explicitly disabled (<code>android:allowBackup="false"</code>) to keep business records under your control.</li>
+        <li>Owner PIN and Cashier Mode lock settings are stored securely on-device using <code>flutter_secure_storage</code> and biometric hardware (<code>USE_BIOMETRIC</code>). Code Mahou does not collect, sell, or upload your shop sales or customer ledger data to developer servers.</li>
+      </ul>
+
+      <h3>2. Contacts, One-Tap Call &amp; WhatsApp Sharing (Zero Sensitive Permissions)</h3>
+      <ul>
+        <li>Kiosk does <strong>not</strong> request sensitive permissions such as <code>READ_CONTACTS</code>, <code>WRITE_CONTACTS</code>, or <code>CALL_PHONE</code>.</li>
+        <li><strong>Contact Picker:</strong> Selecting an existing contact uses the Android system picker (<code>ACTION_PICK</code>), granting one-time access strictly to the single contact name and phone number you choose.</li>
+        <li><strong>Calling &amp; Adding Contacts:</strong> One-tap calling opens your system dialer via <code>ACTION_DIAL</code> (<code>tel:</code>) without placing calls automatically. Saving a new contact opens the system Contacts app via <code>ACTION_INSERT</code>.</li>
+        <li><strong>WhatsApp &amp; Receipt Sharing:</strong> Shared receipt and statement images (PNG) are rendered temporarily in the app cache and shared securely through a dedicated <code>KioskFileProvider</code> (<code>FileProvider</code>) and WhatsApp intents (<code>com.whatsapp</code> / <code>com.whatsapp.w4b</code>).</li>
+      </ul>
+
+      <h3>3. Optional Cloud, AI &amp; Online Services</h3>
+      <ul>
+        <li><strong>Google Drive Auto Backup (Pro, optional):</strong> When you explicitly sign in with Google, Kiosk uploads a backup directly to your own hidden <code>appDataFolder</code> on Google Drive (<code>drive.appdata</code> scope). Code Mahou never has access to your Google credentials or Drive files. Local offline JSON backup and restore are also available.</li>
+        <li><strong>AI Photo-to-Invoice, Supplier Invoice Scanner &amp; Online Barcode Lookup (optional):</strong> Only when you trigger these tools manually, product/invoice photos or barcode numbers are sent over encrypted HTTPS/TLS to <strong>Firebase AI Logic (Gemini)</strong> (protected by <strong>Firebase App Check / Google Play Integrity</strong>) and/or public barcode catalogs (<strong>Open Food/Products/Beauty/Pet Food Facts</strong>, <strong>UPCitemdb</strong>, and <strong>Go-UPC</strong>) solely to recognize items, quantities, or prices. Photos are not permanently stored by Code Mahou.</li>
+        <li><strong>Push Notifications (FCM) &amp; Local Reminders:</strong> Kiosk uses <strong>Firebase Cloud Messaging (FCM)</strong> device tokens and language topics (<code>kiosk_lang_*</code>) for optional app update notifications. Payment and installment reminders are scheduled locally on your device.</li>
+        <li><strong>Studio Apps Catalog:</strong> The "Our Apps" section performs a read-only HTTPS fetch of <code>codemahou.github.io/apps.json</code> with zero personal data transmitted.</li>
+      </ul>
+
+      <h3>4. Device Permissions &amp; Exact Purposes</h3>
+      <ul>
+        <li><strong>Camera (<code>CAMERA</code>):</strong> Barcode scanning, product photos, and optional AI photo-to-invoice scanning.</li>
+        <li><strong>Microphone (<code>RECORD_AUDIO</code>):</strong> Optional voice product search powered by Android speech recognition. No audio is recorded or stored by Kiosk.</li>
+        <li><strong>Bluetooth (<code>BLUETOOTH_SCAN</code> with <code>neverForLocation</code>, <code>BLUETOOTH_CONNECT</code>, plus legacy <code>BLUETOOTH</code> / <code>BLUETOOTH_ADMIN</code> on Android 11 and below):</strong> Used exclusively to connect to 58mm/80mm thermal receipt printers. No location data is collected.</li>
+        <li><strong>Biometrics (<code>USE_BIOMETRIC</code>):</strong> Local Owner PIN / Cashier Mode unlock using your device's fingerprint or face prompt.</li>
+        <li><strong>Notifications &amp; Boot Receiver (<code>POST_NOTIFICATIONS</code>, <code>RECEIVE_BOOT_COMPLETED</code>):</strong> Delivers local payment reminders and optional FCM messages and reschedules local reminders after device restart.</li>
+        <li><strong>Internet &amp; Vibrate (<code>INTERNET</code>, <code>VIBRATE</code>):</strong> Network access for optional AI/Drive/barcode lookup features and free-tier ads, plus haptic feedback on barcode scans.</li>
+      </ul>
+
+      <h3>5. Advertising (Free Tier — Google AdMob)</h3>
+      <ul>
+        <li>The free tier displays ads powered by <strong>Google AdMob</strong>, including Banner ads, Native Advanced ads (with <code>MediaView</code>), cooldown-capped Interstitial ads (never shown during active checkout), cooldown-capped App Open ads, and optional opt-in Rewarded / Rewarded Interstitial ads to earn bonus AI scans.</li>
+        <li>The Google Mobile Ads SDK may collect and process device identifiers (such as the Android Advertising ID), app interactions, and crash/diagnostic data for ad delivery, measurement, and fraud prevention in accordance with <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.</li>
+        <li>Subscribing to <strong>Kiosk Pro</strong> removes all advertisements.</li>
+      </ul>
+
+      <h3>6. In-App Subscriptions (Google Play Billing)</h3>
+      <ul>
+        <li>Kiosk offers optional auto-renewing <strong>Kiosk Pro</strong> subscriptions: Monthly (<code>kiosk_pro_monthly</code>), Quarterly (<code>kiosk_pro_quarterly</code>), Semi-Annual (<code>kiosk_pro_semiannual</code>), and Yearly (<code>kiosk_pro_yearly</code>).</li>
+        <li>All purchases, renewals, and cancellations are handled exclusively and securely by <strong>Google Play Billing</strong>. Code Mahou never accesses or stores your payment card or banking details.</li>
+      </ul>
+
+      <h3>7. Third-Party Privacy Policies</h3>
+      <ul>
+        <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy &amp; Google Drive</a></li>
+        <li><a href="https://support.google.com/admob/answer/6128543?hl=en" target="_blank" rel="noopener">Google AdMob Privacy &amp; Data Disclosure</a></li>
+        <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy &amp; Security</a></li>
+        <li><a href="https://world.openfoodfacts.org/privacy" target="_blank" rel="noopener">Open Food Facts Privacy Policy</a></li>
+      </ul>
+
+      <h3>8. Children's Privacy, Data Deletion &amp; Contact Us</h3>
+      <ul>
+        <li>Kiosk is designed for retail shopkeepers and general business users and is not directed at children under 13. We do not knowingly collect personal information from children under 13.</li>
+        <li>You can permanently delete all local shop data at any time by clearing Kiosk's storage in Android Settings or uninstalling the app. Any optional Google Drive backups can be managed or deleted directly from your Google Account / Drive settings.</li>
+        <li>For data deletion requests, privacy inquiries, or support, please contact <strong>Code Mahou</strong> at <a href="mailto:world.nice44@gmail.com">world.nice44@gmail.com</a> or visit <a href="../apps/kiosk/">https://codemahou.github.io/apps/kiosk/</a>.</li>
+      </ul>
+    </div>
+  </div>
+
+  <footer>
+    &copy; 2026 Code Mahou — Kiosk (<code>com.codemahou.kiosk</code>). All rights reserved. • <a href="../apps/kiosk/">Kiosk Official Page</a> • <a href="../index.html">Code Mahou Studio Home</a>
+  </footer>
+</body>
+</html>

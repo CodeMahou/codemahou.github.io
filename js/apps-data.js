@@ -190,5 +190,29 @@ window.APPS_CONFIG = [
       ar: ["أونلاين وWi-Fi بدون نت", "28 بطل أنمي و6 طاولات", "كوتشينة 12 إلى 52 ورقة", "16 إنجاز Google Play Games"]
     },
     svgIcon: `<img src="./assets/memory-cards-icon.png" alt="Royal Memory Cards" style="width:100%;height:100%;border-radius:14px;object-fit:cover;" />`
+  },
+  {
+    id: "kiosk",
+    name: "Kiosk: Offline POS & Shop Manager",
+    nameAr: "كشك (Kiosk): كاشير وإدارة المحلات",
+    packageId: "com.codemahou.kiosk",
+    iconSrc: "./assets/kiosk-icon.png",
+    categoryKey: "utility",
+    categoryLabel: { en: "Business & POS", ar: "الأعمال ونقاط البيع" },
+    accent: "#0d9488",
+    iconBg: "rgba(13, 148, 136, 0.14)",
+    glow: "rgba(13, 148, 136, 0.24)",
+    playStoreUrl: "https://play.google.com/store/apps/details?id=com.codemahou.kiosk",
+    privacyPolicyUrl: "./privacy/kiosk.html",
+    webPageUrl: "./apps/kiosk/",
+    description: {
+      en: "Smart offline-first POS & shop management app for retail stores, groceries, and kiosks. Fast barcode & voice checkout, multi-unit inventory, customer & supplier debt ledgers with Contacts & WhatsApp invoices, custom QR thermal receipts, AI photo-to-invoice scanning, and optional Google Drive backup across 10 languages.",
+      ar: "تطبيق كاشير وإدارة محلات ذكي يعمل بدون إنترنت للبقالة والسوبرماركت والمتاجر. بيع سريع بالباركود والصوت، مخزون متعدد الوحدات، دفاتر العملاء والموردين مع جهات الاتصال وإرسال الفواتير عبر واتساب، طباعة حرارية مخصصة بكود QR، مسح الفواتير بالذكاء الاصطناعي، ونسخ احتياطي على Google Drive بـ 10 لغات."
+    },
+    features: {
+      en: ["Offline POS & Barcode", "Multi-Unit Stock & Profits", "Contacts & WhatsApp Invoices", "QR Receipts & AI Camera"],
+      ar: ["كاشير وباركود بدون نت", "مخزون وأرباح متعددة الوحدات", "جهات الاتصال وفواتير واتساب", "فواتير QR وكاميرا AI"]
+    },
+    svgIcon: `<img src="./assets/kiosk-icon.png" alt="Kiosk: Offline POS & Shop Manager" style="width:100%;height:100%;border-radius:14px;object-fit:cover;" />`
   }
 ];

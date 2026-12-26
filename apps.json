@@ -4,7 +4,7 @@
   "website": "https://codemahou.github.io/",
   "developer_play_url": "https://play.google.com/store/apps/dev?id=6027673868430212753",
   "updated_at": "2026-12-26",
-  "version": 3,
+  "version": 4,
   "ads": [
     {
       "id": 1,
@@ -141,6 +141,23 @@
       "accent": "#F5C851",
       "badge": "28 Anime Heroes • Online PvP & Wi-Fi",
       "badge_ar": "28 بطل أنمي • أونلاين وWi-Fi محلي"
+    },
+    {
+      "id": 9,
+      "package_id": "com.codemahou.kiosk",
+      "name": "Kiosk: Offline POS & Shop Manager",
+      "name_ar": "كشك (Kiosk): كاشير وإدارة المحلات",
+      "category": "Business & POS",
+      "category_ar": "الأعمال ونقاط البيع",
+      "desc": "Offline-first POS & shop manager with barcode & voice checkout, multi-unit inventory, customer & supplier debt ledgers, direct WhatsApp invoices, custom QR thermal receipts, AI photo-to-invoice scanning, and Google Drive backup across 10 languages.",
+      "desc_ar": "تطبيق كاشير وإدارة محلات يعمل بدون إنترنت مع بيع سريع بالباركود والصوت، ومخزون متعدد الوحدات، ودفاتر العملاء والموردين، وفواتير واتساب مباشرة، وطباعة حرارية مخصصة بكود QR، وكاميرا AI، ونسخ احتياطي على Google Drive بـ 10 لغات.",
+      "url": "https://play.google.com/store/apps/details?id=com.codemahou.kiosk",
+      "page_url": "https://codemahou.github.io/apps/kiosk/",
+      "privacy_url": "https://codemahou.github.io/privacy/kiosk.html",
+      "icon": "https://codemahou.github.io/assets/kiosk-icon.png",
+      "accent": "#0D9488",
+      "badge": "Offline POS • QR Receipts & AI Camera",
+      "badge_ar": "كاشير بدون نت • فواتير QR وكاميرا AI"
     }
   ],
   "apps": [
@@ -279,6 +296,23 @@
       "accent": "#F5C851",
       "badge": "28 Anime Heroes • Online PvP & Wi-Fi",
       "badge_ar": "28 بطل أنمي • أونلاين وWi-Fi محلي"
+    },
+    {
+      "id": 9,
+      "package_id": "com.codemahou.kiosk",
+      "name": "Kiosk: Offline POS & Shop Manager",
+      "name_ar": "كشك (Kiosk): كاشير وإدارة المحلات",
+      "category": "Business & POS",
+      "category_ar": "الأعمال ونقاط البيع",
+      "desc": "Offline-first POS & shop manager with barcode & voice checkout, multi-unit inventory, customer & supplier debt ledgers, direct WhatsApp invoices, custom QR thermal receipts, AI photo-to-invoice scanning, and Google Drive backup across 10 languages.",
+      "desc_ar": "تطبيق كاشير وإدارة محلات يعمل بدون إنترنت مع بيع سريع بالباركود والصوت، ومخزون متعدد الوحدات، ودفاتر العملاء والموردين، وفواتير واتساب مباشرة، وطباعة حرارية مخصصة بكود QR، وكاميرا AI، ونسخ احتياطي على Google Drive بـ 10 لغات.",
+      "url": "https://play.google.com/store/apps/details?id=com.codemahou.kiosk",
+      "page_url": "https://codemahou.github.io/apps/kiosk/",
+      "privacy_url": "https://codemahou.github.io/privacy/kiosk.html",
+      "icon": "https://codemahou.github.io/assets/kiosk-icon.png",
+      "accent": "#0D9488",
+      "badge": "Offline POS • QR Receipts & AI Camera",
+      "badge_ar": "كاشير بدون نت • فواتير QR وكاميرا AI"
     }
   ]
 }
