@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>انضم للتحدي — كروت الذاكرة الملكية (Royal Memory Cards)</title>
+  <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Cairo', system-ui, sans-serif;
+      background: radial-gradient(circle at 50% 15%, #11473b 0%, #07221d 100%);
+      color: #fff9ec;
+      min-height: 100vh;
+      display: flex; align-items: center; justify-content: center; padding: 20px;
+    }
+    .card {
+      width: 100%; max-width: 480px; text-align: center;
+      background: rgba(8, 30, 32, 0.94);
+      border: 2px solid #f5c851; border-radius: 26px;
+      padding: 32px 24px; box-shadow: 0 20px 55px rgba(0,0,0,0.55);
+    }
+    .app-icon {
+      width: 88px; height: 88px; border-radius: 22px;
+      border: 3px solid #f5c851; margin-bottom: 14px;
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.45);
+    }
+    h1 { color: #ffe787; font-size: 1.55rem; margin-bottom: 8px; }
+    p { color: #b7d7cc; font-size: 0.98rem; margin-bottom: 18px; line-height: 1.55; }
+    .code-box {
+      background: rgba(245, 200, 81, 0.12);
+      border: 2px dashed #f5c851; border-radius: 16px;
+      padding: 14px 12px; font-size: 1.85rem; font-weight: 900; letter-spacing: 3px;
+      color: #ffe787; margin-bottom: 14px; direction: ltr;
+      word-break: break-word;
+    }
+    .stats-pill {
+      display: none;
+      background: rgba(52, 211, 153, 0.12);
+      border: 1px solid rgba(52, 211, 153, 0.45);
+      border-radius: 12px;
+      padding: 10px 14px;
+      color: #d1fae5;
+      font-size: 0.9rem;
+      font-weight: 800;
+      margin-bottom: 18px;
+      line-height: 1.5;
+    }
+    .btn {
+      display: block; width: 100%; padding: 14px 18px; border-radius: 16px;
+      font-family: inherit; font-weight: 900; font-size: 1.03rem;
+      text-decoration: none; margin-bottom: 11px; cursor: pointer; border: none;
+    }
+    .btn-gold { background: linear-gradient(180deg, #ffe787 0%, #eab308 100%); color: #241404; }
+    .btn-copy {
+      background: rgba(245, 200, 81, 0.16);
+      border: 1.5px solid rgba(245, 200, 81, 0.65);
+      color: #ffe787; font-size: 0.96rem;
+    }
+    .btn-emerald { background: linear-gradient(180deg, #34d399 0%, #059669 100%); color: #042018; }
+    .btn-subtle {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(245, 200, 81, 0.35);
+      color: #fde68a; font-size: 0.92rem;
+    }
+    .hint { font-size: 0.86rem; color: #9bc0b4; margin-top: 8px; line-height: 1.55; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <img class="app-icon" src="../../assets/memory-cards-icon.png" alt="Royal Memory Cards" onerror="this.style.display='none'" />
+    <h1 id="pageTitle">♠️ دعوة للعب — Royal Memory Cards</h1>
+    <p id="modeDesc">جارٍ فتح التحدي داخل لعبة كروت الذاكرة الملكية...</p>
+    <div class="code-box" id="roomCode">------</div>
+    <div class="stats-pill" id="statsPill"></div>
+    <a class="btn btn-gold" id="openAppBtn" href="memorycards://join">فتح في اللعبة الآن • Open in App</a>
+    <button type="button" class="btn btn-copy" id="copyLinkBtn">نسخ رابط التحدي • Copy Invite Link</button>
+    <a class="btn btn-emerald" id="playStoreBtn" href="https://play.google.com/store/apps/details?id=com.codemahou.memorycards" target="_blank" rel="noopener noreferrer">تحميل من Google Play • Download</a>
+    <a class="btn btn-subtle" href="../../apps/memory-cards/">صفحة اللعبة الرسمية • Official Game Page</a>
+    <div class="hint" id="hintText">إذا لم تفتح اللعبة تلقائيًا، اضغط "فتح في اللعبة الآن" أو انسخ الرابط والصقه داخل اللعبة.</div>
+  </div>
+  <script>
+    (function () {
+      const PLAY_URL = "https://play.google.com/store/apps/details?id=com.codemahou.memorycards";
+      const qs = window.location.search || "";
+      const params = new URLSearchParams(qs);
+      const rawMode = (params.get("mode") || "").toLowerCase();
+      const mode = rawMode || (params.has("s") ? "seed" : (params.has("date") ? "daily" : (params.has("ip") ? "lan" : "online")));
+
+      const rawCode = (params.get("code") || "").trim().toUpperCase().replace(/[^A-Z0-9-]/g, "").slice(0, 16);
+      const rawIp = (params.get("ip") || "").trim().slice(0, 45);
+      const rawSeed = (params.get("s") || "").trim();
+      const seedVal = /^\d{1,12}$/.test(rawSeed) ? rawSeed : "";
+      const rawCards = (params.get("c") || "").trim();
+      const cardsVal = (rawCards === "12" || rawCards === "24" || rawCards === "36" || rawCards === "52") ? rawCards : "24";
+      const rawDate = (params.get("date") || "").trim();
+      const dateVal = /^\d{4}-\d{2}-\d{2}$/.test(rawDate) ? rawDate : "";
+      const byName = (params.get("by") || "").replace(/[\r\n]+/g, " ").trim().slice(0, 24);
+      const pairsVal = /^\d{1,3}$/.test((params.get("p") || "").trim()) ? parseInt(params.get("p"), 10) : 0;
+      const movesVal = /^\d{1,4}$/.test((params.get("m") || "").trim()) ? parseInt(params.get("m"), 10) : 0;
+      const dailyMovesVal = /^\d{1,4}$/.test((params.get("moves") || "").trim()) ? parseInt(params.get("moves"), 10) : 0;
+      const timeTenths = /^\d{1,6}$/.test((params.get("t") || "").trim()) ? parseInt(params.get("t"), 10) : 0;
+      const accRaw = /^\d{1,3}$/.test((params.get("a") || "").trim()) ? parseInt(params.get("a"), 10) : -1;
+      const accVal = accRaw >= 0 && accRaw <= 100 ? accRaw : -1;
+
+      let titleText = "♠️ دعوة للعب — Royal Memory Cards";
+      let displayVal = "------";
+      let descText = "دعوة لغرفة لعب أونلاين • Online Multiplayer Room Invite";
+      let hintText = 'إذا لم تفتح اللعبة تلقائيًا، اضغط "فتح في اللعبة الآن" أو انسخ الرمز أعلاه داخل شاشة الأونلاين.';
+      let statsText = "";
+
+      if (mode === "lan") {
+        displayVal = rawIp || "LAN";
+        descText = "دعوة لغرفة لعب محلي (Wi-Fi / Hotspot) • Local Wi-Fi Room Invite";
+        hintText = 'إذا لم تفتح اللعبة تلقائيًا، اضغط "فتح في اللعبة الآن" أو استخدم شاشة الواي فاي المحلي على نفس الشبكة.';
+      } else if (mode === "seed") {
+        titleText = "🎯 تحدّي نفس المجموعة — Royal Memory Cards";
+        displayVal = seedVal ? ("#" + seedVal) : "SEED";
+        descText = byName
+          ? ("تحدّاك " + byName + " على نفس توزيع الكروت بالضبط (" + cardsVal + " ورقة) • Same-Deck Seed Challenge")
+          : ("تحدّي نفس توزيع الكروت بالضبط (" + cardsVal + " ورقة) • Exact-Deck Seed Challenge");
+        const parts = [];
+        if (pairsVal > 0) parts.push(pairsVal + " زوج");
+        if (movesVal > 0) parts.push(movesVal + " حركة");
+        if (timeTenths > 0) parts.push((timeTenths / 10).toFixed(1) + " ث");
+        if (accVal >= 0 && movesVal > 0) parts.push("دقة " + accVal + "%");
+        if (parts.length > 0) {
+          statsText = "النتيجة المطلوب كسرها: " + parts.join(" • ");
+        }
+        hintText = 'إذا لم تفتح اللعبة تلقائيًا (داخل متصفح واتساب/ماسنجر)، اضغط "فتح في اللعبة الآن" أو "نسخ رابط التحدي" والصقه داخل اللعبة.';
+      } else if (mode === "daily") {
+        titleText = "📅 التحدّي اليومي — Royal Memory Cards";
+        displayVal = dateVal || "DAILY";
+        descText = byName
+          ? ("تحدّاك " + byName + " في التحدّي اليومي العالمي • Worldwide Daily Challenge")
+          : "دعوة للتحدّي اليومي العالمي • Worldwide Daily Challenge";
+        if (dailyMovesVal > 0) {
+          statsText = "نتيجة المتحدّي: " + dailyMovesVal + " حركة • Target: " + dailyMovesVal + " moves";
+        }
+        hintText = 'إذا لم تفتح اللعبة تلقائيًا، اضغط "فتح في اللعبة الآن" للبدء مباشرة.';
+      } else {
+        displayVal = rawCode || "------";
+      }
+
+      document.getElementById("pageTitle").textContent = titleText;
+      document.getElementById("roomCode").textContent = displayVal;
+      document.getElementById("modeDesc").textContent = descText;
+      document.getElementById("hintText").textContent = hintText;
+
+      const statsEl = document.getElementById("statsPill");
+      if (statsText) {
+        statsEl.textContent = statsText;
+        statsEl.style.display = "block";
+      }
+
+      const customLink = "memorycards://join" + qs;
+      const isAndroid = /Android/i.test(navigator.userAgent || "");
+      const launchLink = isAndroid
+        ? ("intent://join" + qs + "#Intent;scheme=memorycards;package=com.codemahou.memorycards;S.browser_fallback_url=" + encodeURIComponent(PLAY_URL) + ";end")
+        : customLink;
+
+      const openBtn = document.getElementById("openAppBtn");
+      openBtn.setAttribute("href", launchLink);
+
+      const copyBtn = document.getElementById("copyLinkBtn");
+      const defaultCopyLabel = copyBtn.textContent;
+      function markCopied() {
+        copyBtn.textContent = "✓ تم النسخ! الصق الرابط داخل اللعبة • Copied!";
+        setTimeout(function () { copyBtn.textContent = defaultCopyLabel; }, 2400);
+      }
+      copyBtn.addEventListener("click", function () {
+        const toCopy = window.location.href;
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(toCopy).then(markCopied).catch(function () {
+            fallbackCopy(toCopy);
+          });
+        } else {
+          fallbackCopy(toCopy);
+        }
+      });
+      function fallbackCopy(text) {
+        try {
+          const ta = document.createElement("textarea");
+          ta.value = text;
+          ta.setAttribute("readonly", "");
+          ta.style.position = "fixed";
+          ta.style.opacity = "0";
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand("copy");
+          document.body.removeChild(ta);
+          markCopied();
+        } catch (_e) {}
+      }
+
+      if (qs.length > 1) {
+        setTimeout(function () {
+          window.location.href = launchLink;
+        }, 250);
+      }
+    })();
+  </script>
+</body>
+</html>
