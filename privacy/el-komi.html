@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>El-Komi Privacy Policy | سياسة الخصوصية للعبة الكومى</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
+  <link rel="stylesheet" href="../css/privacy.css" />
+</head>
+<body data-app="el-komi">
+  <header>
+    <img src="../assets/el-komi-icon.png" alt="El-Komi Icon" onerror="this.style.display='none'" />
+    <h1>El-Komi — Privacy Policy | سياسة الخصوصية</h1>
+    <p>Package: com.codemahou.elkomi • Developer: Code Mahou • Effective Date: December 27, 2026</p>
+  </header>
+
+  <div class="container">
+    <!-- ARABIC SECTION -->
+    <div class="card" dir="rtl">
+      <span class="badge">النسخة العربية</span>
+      <h2>سياسة الخصوصية للعبة الكومى — El-Komi (<code>com.codemahou.elkomi</code>)</h2>
+      <p>
+        طوّر استوديو <strong>Code Mahou</strong> تطبيق <strong>الكومى: ألعاب الكوتشينة المصرية (El-Komi: Egyptian Card Games)</strong> لنظام أندرويد. نحن نحترم خصوصيتك ونلتزم بالشفافية الكاملة في التعامل مع البيانات والأذونات والخدمات الخارجية وفقاً لسياسات متجر Google Play.
+      </p>
+
+      <h3>1. عدم إلزامية إنشاء حساب والتخزين المحلي للبيانات (Local-First Storage)</h3>
+      <ul>
+        <li>لا يتطلب التطبيق إنشاء حساب شخصي، ولا نطلب أو نجمع اسمك الحقيقي، بريدك الإلكتروني، رقم هاتفك، موقعك الجغرافي (GPS)، جهات اتصالك، صورك، أو تسجيلاتك الصوتية.</li>
+        <li>تُحفظ جميع تفضيلاتك وبيانات اللعب المحلية (اللغة المختارة، اتجاه الشاشة، إعدادات الموسيقى والصوت والاهتزاز، الاسم المستعار والأفاتار الاختياري، حفظ واستئناف المباريات الأوفلاين، وإحصائيات الفورات وأدوار الشاي) <strong>محلياً على جهازك</strong> عبر <code>AndroidX DataStore</code>.</li>
+      </ul>
+
+      <h3>2. اللعب الجماعي (أونلاين، الشبكة المحلية Wi-Fi / Hotspot، ومسح رمز QR)</h3>
+      <ul>
+        <li><strong>اللعب الأونلاين (Firebase Anonymous Auth &amp; Realtime Database):</strong> عند اختيارك إنشاء أو الانضمام إلى غرفة أونلاين (عامة أو خاصة)، يستخدم التطبيق <strong>المصادقة المجهولة من Firebase</strong> لإنشاء معرّف جلسة عشوائي مؤقت، و<strong>Firebase Realtime Database</strong> لمزامنة حالة الغرفة وحركات الورق والاسم المستعار والأفاتار المختار وتفاعلات "دور الشاي" والتعليقات السريعة المحددة مسبقاً فقط (لا توجد دردشة نصية حرة أو صوتية). جميع الاتصالات مشفّرة عبر HTTPS/TLS وتُنظّف الغرف المؤقتة تلقائياً عند المغادرة أو الانقطاع عبر <code>onDisconnect()</code>.</li>
+        <li><strong>اللعب المحلي بدون إنترنت (Wi-Fi / Hotspot):</strong> يستخدم التطبيق أذونات الشبكة المحلية (<code>ACCESS_WIFI_STATE</code> و<code>CHANGE_WIFI_MULTICAST_STATE</code> و<code>ACCESS_NETWORK_STATE</code>) لاكتشاف الغرف القريبة تلقائياً عبر Android NSD وتبادل حركات اللعب مباشرة بين الأجهزة على نفس الشبكة دون إرسال أي بيانات إلى خوادم خارجية.</li>
+        <li><strong>مسح رمز QR للانضمام السريع:</strong> يعتمد المسح على خدمة <strong>Google Play Services Code Scanner</strong> التي تعالج الرمز محلياً على جهازك دون طلب صلاحية كاميرا دائمة ودون حفظ أو رفع أي صور أو مقاطع فيديو.</li>
+      </ul>
+
+      <h3>3. الإعلانات والموافقة (Google AdMob &amp; UMP) وكتالوج تطبيقات الاستوديو</h3>
+      <ul>
+        <li>تعرض النسخة المجانية إعلانات عبر <strong>Google AdMob</strong> (إعلانات فتح التطبيق، إعلانات بانر، إعلانات بينية محدودة التكرار، إعلانات Native، وإعلانات بمكافأة اختيارية أو بينية بمكافأة مع شاشة تنبيه مسبقة).</li>
+        <li>قد تجمع حزمة Google Mobile Ads SDK معرّف الإعلانات الخاص بالجهاز (Advertising ID)، وبيانات التفاعل مع الإعلانات، وسجلات الأعطال والتشخيص لعرض الإعلانات وقياس أدائها ومكافحة الاحتيال وفقاً لسياسة خصوصية Google.</li>
+        <li>يدعم التطبيق نظام موافقة المستخدم <strong>Google User Messaging Platform (UMP)</strong> في المناطق التي تتطلب ذلك (مثل المنطقة الاقتصادية الأوروبية والمملكة المتحدة)، ويمكنك مراجعة أو تعديل خيارات الخصوصية والإعلانات في أي وقت من داخل صفحة الإعدادات في التطبيق.</li>
+        <li>يجلب التطبيق أيضاً ملف <code>https://codemahou.github.io/apps.json</code> العام للقراءة فقط لعرض صفحة "تطبيقاتنا" وبطاقات ترويج بديلة لتطبيقات Code Mahou عند عدم توفر إعلان أو في وضع عدم الاتصال، دون إرسال أي بيانات شخصية.</li>
+      </ul>
+
+      <h3>4. الاشتراكات داخل التطبيق (Google Play Billing)</h3>
+      <ul>
+        <li>يوفر التطبيق اشتراكات اختيارية متجددة تلقائياً لإزالة جميع الإعلانات (<strong>اشتراك شهري</strong> <code>elkomi_pro_monthly</code> و<strong>اشتراك سنوي</strong> <code>elkomi_pro_yearly</code>).</li>
+        <li>تتم جميع عمليات الدفع والتجديد والإلغاء والاستعادة حصرياً وبأمان عبر <strong>Google Play Billing</strong>. لا يصل استوديو Code Mahou أبداً إلى أرقام بطاقاتك البنكية أو بيانات الدفع الخاصة بك، ويمكنك إدارة أو إلغاء اشتراكك في أي وقت من إعدادات Google Play.</li>
+      </ul>
+
+      <h3>5. روابط سياسات الخصوصية لمزودي الخدمة</h3>
+      <ul>
+        <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">سياسة خصوصية Google وGoogle Play</a></li>
+        <li><a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener">معلومات خصوصية Google AdMob</a></li>
+        <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">سياسة الخصوصية والأمان لـ Google Firebase</a></li>
+      </ul>
+
+      <h3>6. خصوصية الأطفال، حذف البيانات، والتواصل معنا</h3>
+      <ul>
+        <li>تطبيق الكومى موجّه لجمهور عام (13 عاماً فأكثر) ولا نجمع عمداً أي بيانات شخصية من الأطفال دون سن 13 عاماً.</li>
+        <li>يمكنك في أي وقت حذف جميع بياناتك المحلية بالكامل عبر مسح بيانات التطبيق من إعدادات نظام الأندرويد أو إلغاء تثبيت التطبيق. نظراً لأن اللعب الأونلاين يعتمد على جلسات مجهولة وغرف مؤقتة دون حسابات شخصية، لا يحتفظ استوديو Code Mahou بأي سجلات شخصية عنك على خوادمنا.</li>
+        <li>لأي استفسار يتعلق بالخصوصية أو طلبات حذف البيانات أو الدعم الفني، يرجى التواصل معنا عبر البريد الإلكتروني: <a href="mailto:world.nice44@gmail.com">world.nice44@gmail.com</a> أو زيارة صفحة التطبيق الرسمية: <a href="../apps/el-komi/">https://codemahou.github.io/apps/el-komi/</a>.</li>
+      </ul>
+    </div>
+
+    <!-- ENGLISH SECTION -->
+    <div class="card en-section" dir="ltr">
+      <span class="badge">English Version</span>
+      <h2>Privacy Policy for El-Komi: Egyptian Card Games (<code>com.codemahou.elkomi</code>)</h2>
+      <p>
+        <strong>Code Mahou</strong> built <strong>El-Komi: Egyptian Card Games</strong> for Android. We respect your privacy and are committed to transparent data practices in compliance with Google Play Developer Program Policies. This Privacy Policy explains how information, permissions, and third-party services are handled when you use the app.
+      </p>
+
+      <h3>1. No Mandatory Account &amp; Local-First Storage</h3>
+      <ul>
+        <li>No personal account registration is required to play. We never ask for or collect your real name, email address, phone number, precise GPS location, contacts, photos, or audio recordings.</li>
+        <li>Your preferences and local gameplay data (selected language, screen orientation, music/SFX/haptics toggles, optional display nickname &amp; café avatar, saved offline matches, and Fora/Tea Round statistics) are stored <strong>locally on your device</strong> using <code>AndroidX DataStore</code>.</li>
+      </ul>
+
+      <h3>2. Multiplayer (Online Rooms, Local Wi-Fi / Hotspot &amp; QR Invites)</h3>
+      <ul>
+        <li><strong>Online Multiplayer (Firebase Anonymous Auth &amp; Realtime Database):</strong> When you create or join a Public or Private online room, the app uses <strong>Firebase Anonymous Authentication</strong> (generating a temporary anonymous session ID) and <strong>Firebase Realtime Database</strong> solely to synchronize room state, card plays, your chosen display nickname/avatar, Tea Round treats, and preset café reactions (there is no free-form text or voice chat). All network traffic is encrypted in transit via HTTPS/TLS, and ephemeral room data is automatically cleaned up via <code>onDisconnect()</code>.</li>
+        <li><strong>Offline Local Wi-Fi / Hotspot Multiplayer:</strong> Uses local network permissions (<code>ACCESS_WIFI_STATE</code>, <code>CHANGE_WIFI_MULTICAST_STATE</code>, <code>ACCESS_NETWORK_STATE</code>) strictly to discover nearby rooms via Android NSD and exchange game moves directly over your local Wi-Fi or hotspot with zero external servers.</li>
+        <li><strong>QR Code Room Invites:</strong> Powered by on-device <strong>Google Play Services Code Scanner</strong> without requesting permanent camera permissions and without saving, recording, or uploading any images or video.</li>
+      </ul>
+
+      <h3>3. Advertising, Consent (Google AdMob &amp; UMP) &amp; Studio Catalog</h3>
+      <ul>
+        <li>The free tier displays ads through <strong>Google AdMob</strong> (App Open, Banner, frequency-capped Interstitial, Native Advanced, optional opt-in Rewarded, and pre-notified Rewarded Interstitial ads).</li>
+        <li>The Google Mobile Ads SDK may collect and share device identifiers (such as the Android Advertising ID), ad interactions, and crash/diagnostic data for ad delivery, measurement, and fraud prevention in accordance with <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.</li>
+        <li>Where required by law (such as the EEA and UK), the app presents Google's <strong>User Messaging Platform (UMP)</strong> consent form. You can review or update your ad consent preferences anytime from the in-app Settings screen.</li>
+        <li>The app also performs a read-only fetch of our public catalog at <code>https://codemahou.github.io/apps.json</code> to display our "More Apps" screen and fallback Code Mahou house promos when offline or when no ad is available, without sending any personal data.</li>
+      </ul>
+
+      <h3>4. In-App Subscriptions (Google Play Billing)</h3>
+      <ul>
+        <li>The app offers optional auto-renewing subscriptions to remove all advertisements (<strong>Monthly</strong> <code>elkomi_pro_monthly</code> and <strong>Yearly</strong> <code>elkomi_pro_yearly</code>).</li>
+        <li>All purchases, renewals, restorations, and cancellations are processed exclusively and securely by <strong>Google Play Billing</strong>. Code Mahou never accesses, processes, or stores your payment card or banking details. You can manage or cancel your subscription at any time in Google Play settings.</li>
+      </ul>
+
+      <h3>5. Third-Party Privacy Policies</h3>
+      <ul>
+        <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy &amp; Google Play</a></li>
+        <li><a href="https://support.google.com/admob/answer/6128543?hl=en" target="_blank" rel="noopener">Google AdMob Privacy &amp; Data Disclosure</a></li>
+        <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy &amp; Security</a></li>
+      </ul>
+
+      <h3>6. Children's Privacy, Data Deletion &amp; Contact Us</h3>
+      <ul>
+        <li>El-Komi is intended for a general audience (13+) and does not knowingly collect personally identifiable information from children under 13.</li>
+        <li>You can permanently delete all local app data at any time by clearing the app's storage in Android Settings or uninstalling the app. Because Online Multiplayer uses anonymous session IDs and ephemeral room state with no personal accounts, Code Mahou does not retain personally identifiable records on our servers.</li>
+        <li>For privacy questions, data deletion inquiries, or support, please contact <strong>Code Mahou</strong> at <a href="mailto:world.nice44@gmail.com">world.nice44@gmail.com</a> or visit <a href="../apps/el-komi/">https://codemahou.github.io/apps/el-komi/</a>.</li>
+      </ul>
+    </div>
+  </div>
+
+  <footer>
+    &copy; 2026 Code Mahou — El-Komi: Egyptian Card Games (<code>com.codemahou.elkomi</code>). All rights reserved. • <a href="../apps/el-komi/">El-Komi Official Page</a> • <a href="../index.html">Code Mahou Studio Home</a>
+  </footer>
+</body>
+</html>

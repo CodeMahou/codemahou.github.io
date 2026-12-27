@@ -214,5 +214,29 @@ window.APPS_CONFIG = [
       ar: ["كاشير وباركود بدون نت", "مخزون وأرباح متعددة الوحدات", "جهات الاتصال وفواتير واتساب", "فواتير QR وكاميرا AI"]
     },
     svgIcon: `<img src="./assets/kiosk-icon.png" alt="Kiosk: Offline POS & Shop Manager" style="width:100%;height:100%;border-radius:14px;object-fit:cover;" />`
+  },
+  {
+    id: "elkomi",
+    name: "El-Komi: Egyptian Card Games",
+    nameAr: "الكومى: ألعاب الكوتشينة المصرية",
+    packageId: "com.codemahou.elkomi",
+    iconSrc: "./assets/el-komi-icon.png",
+    categoryKey: "games",
+    categoryLabel: { en: "Egyptian Card Games", ar: "ألعاب الكوتشينة المصرية" },
+    accent: "#d4a037",
+    iconBg: "rgba(212, 160, 55, 0.16)",
+    glow: "rgba(212, 160, 55, 0.28)",
+    playStoreUrl: "https://play.google.com/store/apps/details?id=com.codemahou.elkomi",
+    privacyPolicyUrl: "./privacy/el-komi.html",
+    webPageUrl: "./apps/el-komi/",
+    description: {
+      en: "7 authentic Egyptian card games in one Baladi Café app: El-Komi, Classic Basra, El-Shayeb, El-Bosta, Tarneeb, Concan & Estimation! Enjoy interactive Tea Rounds, original Oud music, smart Offline AI, Local Wi-Fi / Hotspot, Online multiplayer, and 12 languages.",
+      ar: "7 ألعاب كوتشينة مصرية أصيلة في تطبيق واحد بأجواء القهوة البلدي: الكومي الطاير، البصرة التجميع، الشايب، البوستة، الطرنيب، الكونكان، والاستيميشن! مع دور الشاي التفاعلي وموسيقى العود، وذكاء اصطناعي، ولعب Wi-Fi محلي وأونلاين بـ 12 لغة."
+    },
+    features: {
+      en: ["7 Egyptian Card Games", "Tea Round & Oud Music", "Offline AI, Wi-Fi & Online", "12 Languages (RTL/LTR)"],
+      ar: ["7 ألعاب كوتشينة مصرية", "دور الشاي وموسيقى عود", "أوفلاين وWi-Fi وأونلاين", "يدعم 12 لغة عالمية"]
+    },
+    svgIcon: `<img src="./assets/el-komi-icon.png" alt="El-Komi: Egyptian Card Games" style="width:100%;height:100%;border-radius:14px;object-fit:cover;" />`
   }
 ];

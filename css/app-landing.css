@@ -108,6 +108,38 @@ body[data-app="mal-random-anime"] {
   --footer-link: #c084fc;
 }
 
+body[data-app="el-komi"] {
+  --bg-base: #120c08;
+  --bg-surface: #1b120c;
+  --bg-card: rgba(31, 21, 14, 0.88);
+  --bg-nav: rgba(18, 12, 8, 0.92);
+  --border-subtle: rgba(212, 160, 55, 0.28);
+  --body-bg-image:
+    radial-gradient(circle at 18% 8%, rgba(13, 107, 78, 0.2), transparent 44%),
+    radial-gradient(circle at 82% 14%, rgba(212, 160, 55, 0.16), transparent 42%);
+  --app-accent: #d4a037;
+  --badge-bg: rgba(212, 160, 55, 0.16);
+  --badge-border: rgba(212, 160, 55, 0.48);
+  --badge-color: #fde68a;
+  --grad-title: linear-gradient(135deg, #fde68a 0%, #d4a037 52%, #34d399 100%);
+  --btn-bg: linear-gradient(135deg, #d4a037, #b45309);
+  --btn-color: #160e07;
+  --btn-shadow: 0 12px 30px rgba(212, 160, 55, 0.34);
+  --btn-shadow-hover: 0 16px 36px rgba(212, 160, 55, 0.5);
+  --showcase-bg: linear-gradient(160deg, rgba(13, 107, 78, 0.78), rgba(27, 18, 12, 0.96));
+  --showcase-border: rgba(212, 160, 55, 0.58);
+  --showcase-img-border: #d4a037;
+  --spec-strong: #fde68a;
+  --spec-divider: rgba(212, 160, 55, 0.18);
+  --card-title: #fde68a;
+  --card-hover-border: rgba(212, 160, 55, 0.55);
+  --card-hover-transform: translateY(-2px);
+  --footer-link: #fde68a;
+  --stat-bg: rgba(31, 21, 14, 0.78);
+  --stat-border: rgba(212, 160, 55, 0.28);
+  --stat-num: #fde047;
+}
+
 body[data-app="memory-cards"] {
   --bg-base: #051210;
   --bg-surface: #091d19;
@@ -209,6 +241,27 @@ body[data-app="wimeco"] {
   --spec-strong: #6b21a8;
   --card-title: #6b21a8;
   --footer-link: #7e22ce;
+}
+
+[data-theme="light"] body[data-app="el-komi"] {
+  --bg-base: #fdfaf5;
+  --bg-surface: #f7efe2;
+  --bg-card: rgba(255, 255, 255, 0.95);
+  --bg-nav: rgba(253, 250, 245, 0.94);
+  --border-subtle: rgba(180, 83, 9, 0.22);
+  --body-bg-image:
+    radial-gradient(circle at 18% 8%, rgba(13, 107, 78, 0.09), transparent 44%),
+    radial-gradient(circle at 82% 14%, rgba(212, 160, 55, 0.12), transparent 42%);
+  --badge-bg: rgba(212, 160, 55, 0.16);
+  --badge-color: #78350f;
+  --grad-title: linear-gradient(135deg, #92400e 0%, #b45309 52%, #065f46 100%);
+  --showcase-bg: linear-gradient(160deg, #ecfdf5, #fffbeb);
+  --spec-strong: #78350f;
+  --card-title: #78350f;
+  --footer-link: #92400e;
+  --stat-bg: #ffffff;
+  --stat-border: rgba(180, 83, 9, 0.24);
+  --stat-num: #92400e;
 }
 
 [data-theme="light"] body[data-app="memory-cards"] {

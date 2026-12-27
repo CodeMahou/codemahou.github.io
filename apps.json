@@ -3,8 +3,8 @@
   "studio_ar": "كود ماهو (Code Mahou)",
   "website": "https://codemahou.github.io/",
   "developer_play_url": "https://play.google.com/store/apps/dev?id=6027673868430212753",
-  "updated_at": "2026-12-26",
-  "version": 4,
+  "updated_at": "2026-12-27",
+  "version": 5,
   "ads": [
     {
       "id": 1,
@@ -158,6 +158,23 @@
       "accent": "#0D9488",
       "badge": "Offline POS • QR Receipts & AI Camera",
       "badge_ar": "كاشير بدون نت • فواتير QR وكاميرا AI"
+    },
+    {
+      "id": 10,
+      "package_id": "com.codemahou.elkomi",
+      "name": "El-Komi: Egyptian Card Games",
+      "name_ar": "الكومى: ألعاب الكوتشينة المصرية",
+      "category": "Egyptian Card Games",
+      "category_ar": "ألعاب الكوتشينة المصرية",
+      "desc": "7 authentic Egyptian card games in one Baladi Café app: El-Komi, Classic Basra, El-Shayeb, El-Bosta, Tarneeb, Concan & Estimation! Features interactive Tea Rounds, original Oud music, Offline AI, Local Wi-Fi / Hotspot, Online multiplayer, and 12 languages.",
+      "desc_ar": "7 ألعاب كوتشينة مصرية أصيلة في تطبيق واحد بأجواء القهوة البلدي: الكومي الطاير، البصرة التجميع، الشايب، البوستة، الطرنيب، الكونكان، والاستيميشن! مع دور الشاي التفاعلي وموسيقى العود، أوفلاين وWi-Fi محلي وأونلاين بـ 12 لغة.",
+      "url": "https://play.google.com/store/apps/details?id=com.codemahou.elkomi",
+      "page_url": "https://codemahou.github.io/apps/el-komi/",
+      "privacy_url": "https://codemahou.github.io/privacy/el-komi.html",
+      "icon": "https://codemahou.github.io/assets/el-komi-icon.png",
+      "accent": "#D4A037",
+      "badge": "7 Egyptian Games • Tea Round & Online",
+      "badge_ar": "7 ألعاب مصرية • دور الشاي وأونلاين"
     }
   ],
   "apps": [
@@ -313,6 +330,23 @@
       "accent": "#0D9488",
       "badge": "Offline POS • QR Receipts & AI Camera",
       "badge_ar": "كاشير بدون نت • فواتير QR وكاميرا AI"
+    },
+    {
+      "id": 10,
+      "package_id": "com.codemahou.elkomi",
+      "name": "El-Komi: Egyptian Card Games",
+      "name_ar": "الكومى: ألعاب الكوتشينة المصرية",
+      "category": "Egyptian Card Games",
+      "category_ar": "ألعاب الكوتشينة المصرية",
+      "desc": "7 authentic Egyptian card games in one Baladi Café app: El-Komi, Classic Basra, El-Shayeb, El-Bosta, Tarneeb, Concan & Estimation! Features interactive Tea Rounds, original Oud music, Offline AI, Local Wi-Fi / Hotspot, Online multiplayer, and 12 languages.",
+      "desc_ar": "7 ألعاب كوتشينة مصرية أصيلة في تطبيق واحد بأجواء القهوة البلدي: الكومي الطاير، البصرة التجميع، الشايب، البوستة، الطرنيب، الكونكان، والاستيميشن! مع دور الشاي التفاعلي وموسيقى العود، أوفلاين وWi-Fi محلي وأونلاين بـ 12 لغة.",
+      "url": "https://play.google.com/store/apps/details?id=com.codemahou.elkomi",
+      "page_url": "https://codemahou.github.io/apps/el-komi/",
+      "privacy_url": "https://codemahou.github.io/privacy/el-komi.html",
+      "icon": "https://codemahou.github.io/assets/el-komi-icon.png",
+      "accent": "#D4A037",
+      "badge": "7 Egyptian Games • Tea Round & Online",
+      "badge_ar": "7 ألعاب مصرية • دور الشاي وأونلاين"
     }
   ]
 }
